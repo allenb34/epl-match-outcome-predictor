@@ -1,276 +1,16 @@
 [
   {
-    "match_id": 560658,
-    "utc_date": "2026-11-27 20:00:00+00:00",
-    "matchday": 12,
-    "home_team": "Nottingham",
-    "away_team": "Chelsea",
-    "home_win_prob": 0.3319132523962427,
-    "draw_prob": 0.34609330771254926,
-    "away_win_prob": 0.32199343989120804,
-    "predicted_result": "D",
-    "predicted_result_display": "Draw",
-    "confidence": 0.34609330771254926
-  },
-  {
-    "match_id": 560652,
-    "utc_date": "2026-11-28 15:00:00+00:00",
-    "matchday": 12,
-    "home_team": "Leeds United",
-    "away_team": "Coventry City",
-    "home_win_prob": 0.47550839908007125,
-    "draw_prob": 0.27928233406674524,
-    "away_win_prob": 0.24520926685318378,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.47550839908007125
-  },
-  {
-    "match_id": 560655,
-    "utc_date": "2026-11-28 15:00:00+00:00",
-    "matchday": 12,
-    "home_team": "Man United",
-    "away_team": "Brentford",
-    "home_win_prob": 0.3774918523730833,
-    "draw_prob": 0.2009597969549743,
-    "away_win_prob": 0.4215483506719427,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4215483506719427
-  },
-  {
-    "match_id": 560653,
-    "utc_date": "2026-11-28 17:30:00+00:00",
-    "matchday": 12,
-    "home_team": "Ipswich Town",
-    "away_team": "Aston Villa",
-    "home_win_prob": 0.19221068913909922,
-    "draw_prob": 0.2787615163265772,
-    "away_win_prob": 0.5290277945343236,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.5290277945343236
-  },
-  {
-    "match_id": 560656,
-    "utc_date": "2026-11-29 12:00:00+00:00",
-    "matchday": 12,
-    "home_team": "Everton",
-    "away_team": "Liverpool",
-    "home_win_prob": 0.27663715339884937,
-    "draw_prob": 0.3318204470138295,
-    "away_win_prob": 0.39154239958732134,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.39154239958732134
-  },
-  {
-    "match_id": 560660,
-    "utc_date": "2026-11-29 14:05:00+00:00",
-    "matchday": 12,
-    "home_team": "Sunderland",
-    "away_team": "Tottenham",
-    "home_win_prob": 0.39117296440652943,
-    "draw_prob": 0.24444981335357852,
-    "away_win_prob": 0.3643772222398924,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.39117296440652943
-  },
-  {
-    "match_id": 560661,
-    "utc_date": "2026-11-29 14:05:00+00:00",
-    "matchday": 12,
-    "home_team": "Crystal Palace",
-    "away_team": "Hull City",
-    "home_win_prob": 0.3824194148680587,
-    "draw_prob": 0.2773391390045721,
-    "away_win_prob": 0.3402414461273692,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.3824194148680587
-  },
-  {
-    "match_id": 560657,
-    "utc_date": "2026-11-29 14:05:00+00:00",
-    "matchday": 12,
-    "home_team": "Fulham",
-    "away_team": "Bournemouth",
-    "home_win_prob": 0.4060071126144025,
-    "draw_prob": 0.2758318742922945,
-    "away_win_prob": 0.318161013093303,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4060071126144025
-  },
-  {
-    "match_id": 560659,
-    "utc_date": "2026-11-29 14:05:00+00:00",
-    "matchday": 12,
-    "home_team": "Brighton Hove",
-    "away_team": "Newcastle",
-    "home_win_prob": 0.5205077683675673,
-    "draw_prob": 0.21141131788078696,
-    "away_win_prob": 0.268080913751646,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5205077683675673
-  },
-  {
-    "match_id": 560654,
-    "utc_date": "2026-11-29 16:30:00+00:00",
-    "matchday": 12,
-    "home_team": "Arsenal",
-    "away_team": "Man City",
-    "home_win_prob": 0.4522446390136929,
-    "draw_prob": 0.28079865529610226,
-    "away_win_prob": 0.26695670569020524,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4522446390136929
-  },
-  {
-    "match_id": 560668,
-    "utc_date": "2026-12-01 20:00:00+00:00",
-    "matchday": 13,
-    "home_team": "Coventry City",
-    "away_team": "Ipswich Town",
-    "home_win_prob": 0.5884048402278407,
-    "draw_prob": 0.24023910737544518,
-    "away_win_prob": 0.17135605239671414,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5884048402278407
-  },
-  {
-    "match_id": 560663,
-    "utc_date": "2026-12-02 19:30:00+00:00",
-    "matchday": 13,
-    "home_team": "Liverpool",
-    "away_team": "Sunderland",
-    "home_win_prob": 0.5720723897335114,
-    "draw_prob": 0.2478867363953579,
-    "away_win_prob": 0.1800408738711309,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5720723897335114
-  },
-  {
-    "match_id": 560664,
-    "utc_date": "2026-12-02 19:30:00+00:00",
-    "matchday": 13,
-    "home_team": "Hull City",
-    "away_team": "Nottingham",
-    "home_win_prob": 0.36512472592922307,
-    "draw_prob": 0.3104370832958887,
-    "away_win_prob": 0.32443819077488856,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.36512472592922307
-  },
-  {
-    "match_id": 560665,
-    "utc_date": "2026-12-02 19:30:00+00:00",
-    "matchday": 13,
-    "home_team": "Chelsea",
-    "away_team": "Crystal Palace",
-    "home_win_prob": 0.44660639261249424,
-    "draw_prob": 0.3584612292990619,
-    "away_win_prob": 0.19493237808844402,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.44660639261249424
-  },
-  {
-    "match_id": 560669,
-    "utc_date": "2026-12-02 19:30:00+00:00",
-    "matchday": 13,
-    "home_team": "Man City",
-    "away_team": "Leeds United",
-    "home_win_prob": 0.5549737771899995,
-    "draw_prob": 0.24353719662856288,
-    "away_win_prob": 0.20148902618143757,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5549737771899995
-  },
-  {
-    "match_id": 560671,
-    "utc_date": "2026-12-02 20:15:00+00:00",
-    "matchday": 13,
-    "home_team": "Bournemouth",
-    "away_team": "Brighton Hove",
-    "home_win_prob": 0.3759747489665925,
-    "draw_prob": 0.35204460407322996,
-    "away_win_prob": 0.27198064696017754,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.3759747489665925
-  },
-  {
-    "match_id": 560670,
-    "utc_date": "2026-12-02 20:15:00+00:00",
-    "matchday": 13,
-    "home_team": "Newcastle",
-    "away_team": "Man United",
-    "home_win_prob": 0.5269799499267055,
-    "draw_prob": 0.23130696979835208,
-    "away_win_prob": 0.24171308027494287,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5269799499267055
-  },
-  {
-    "match_id": 560666,
-    "utc_date": "2026-12-02 20:15:00+00:00",
-    "matchday": 13,
-    "home_team": "Aston Villa",
-    "away_team": "Everton",
-    "home_win_prob": 0.5453183475153258,
-    "draw_prob": 0.21645262525992004,
-    "away_win_prob": 0.23822902722475445,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5453183475153258
-  },
-  {
-    "match_id": 560667,
-    "utc_date": "2026-12-02 20:15:00+00:00",
-    "matchday": 13,
-    "home_team": "Brentford",
-    "away_team": "Arsenal",
-    "home_win_prob": 0.2483296450495934,
-    "draw_prob": 0.31187485487389743,
-    "away_win_prob": 0.4397955000765093,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4397955000765093
-  },
-  {
-    "match_id": 560662,
-    "utc_date": "2026-12-03 20:00:00+00:00",
-    "matchday": 13,
-    "home_team": "Tottenham",
-    "away_team": "Fulham",
-    "home_win_prob": 0.37738606765164184,
-    "draw_prob": 0.37600390505971354,
-    "away_win_prob": 0.2466100272886444,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.37738606765164184
-  },
-  {
     "match_id": 560676,
     "utc_date": "2026-12-05 12:30:00+00:00",
     "matchday": 14,
     "home_team": "Chelsea",
     "away_team": "Liverpool",
-    "home_win_prob": 0.3907947496690399,
-    "draw_prob": 0.2003474210935302,
-    "away_win_prob": 0.4088578292374301,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4088578292374301
+    "home_win_prob": 0.44229375946271793,
+    "draw_prob": 0.18936609404653365,
+    "away_win_prob": 0.36834014649074864,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.44229375946271793
   },
   {
     "match_id": 560673,
@@ -278,12 +18,12 @@
     "matchday": 14,
     "home_team": "Man United",
     "away_team": "Coventry City",
-    "home_win_prob": 0.5185195553931389,
-    "draw_prob": 0.22591149476627084,
-    "away_win_prob": 0.2555689498405905,
+    "home_win_prob": 0.46935045870198266,
+    "draw_prob": 0.24727409588212637,
+    "away_win_prob": 0.28337544541589127,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5185195553931389
+    "confidence": 0.46935045870198266
   },
   {
     "match_id": 560674,
@@ -291,12 +31,12 @@
     "matchday": 14,
     "home_team": "Leeds United",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.559713489656533,
-    "draw_prob": 0.2704748854520524,
-    "away_win_prob": 0.16981162489141446,
+    "home_win_prob": 0.5983475160860023,
+    "draw_prob": 0.2640982624422832,
+    "away_win_prob": 0.1375542214717145,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.559713489656533
+    "confidence": 0.5983475160860023
   },
   {
     "match_id": 560678,
@@ -304,12 +44,12 @@
     "matchday": 14,
     "home_team": "Bournemouth",
     "away_team": "Hull City",
-    "home_win_prob": 0.43854088323956114,
-    "draw_prob": 0.3316141128225475,
-    "away_win_prob": 0.22984500393789145,
+    "home_win_prob": 0.39218951744475766,
+    "draw_prob": 0.33543551942073635,
+    "away_win_prob": 0.272374963134506,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.43854088323956114
+    "confidence": 0.39218951744475766
   },
   {
     "match_id": 560679,
@@ -317,12 +57,12 @@
     "matchday": 14,
     "home_team": "Aston Villa",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.4182965710347086,
-    "draw_prob": 0.3915110407598625,
-    "away_win_prob": 0.19019238820542878,
+    "home_win_prob": 0.40790137511469693,
+    "draw_prob": 0.3475647332406016,
+    "away_win_prob": 0.24453389164470188,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4182965710347086
+    "confidence": 0.40790137511469693
   },
   {
     "match_id": 560680,
@@ -330,12 +70,12 @@
     "matchday": 14,
     "home_team": "Nottingham",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.32320527417499234,
-    "draw_prob": 0.37319629417025085,
-    "away_win_prob": 0.30359843165475675,
+    "home_win_prob": 0.3138475581746745,
+    "draw_prob": 0.3870167196123648,
+    "away_win_prob": 0.2991357222129608,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.37319629417025085
+    "confidence": 0.3870167196123648
   },
   {
     "match_id": 560677,
@@ -343,12 +83,12 @@
     "matchday": 14,
     "home_team": "Brentford",
     "away_team": "Man City",
-    "home_win_prob": 0.31522413772874625,
-    "draw_prob": 0.34629111308628535,
-    "away_win_prob": 0.33848474918496846,
+    "home_win_prob": 0.3416548363345634,
+    "draw_prob": 0.37608351242489696,
+    "away_win_prob": 0.28226165124054,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.34629111308628535
+    "confidence": 0.37608351242489696
   },
   {
     "match_id": 560675,
@@ -356,12 +96,12 @@
     "matchday": 14,
     "home_team": "Newcastle",
     "away_team": "Sunderland",
-    "home_win_prob": 0.4355582606444626,
-    "draw_prob": 0.28513913408312097,
-    "away_win_prob": 0.2793026052724166,
+    "home_win_prob": 0.41838164024993757,
+    "draw_prob": 0.2812353608554007,
+    "away_win_prob": 0.300382998894662,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4355582606444626
+    "confidence": 0.41838164024993757
   },
   {
     "match_id": 560681,
@@ -369,12 +109,12 @@
     "matchday": 14,
     "home_team": "Everton",
     "away_team": "Fulham",
-    "home_win_prob": 0.37828049577772516,
-    "draw_prob": 0.3181229640767237,
-    "away_win_prob": 0.3035965401455514,
+    "home_win_prob": 0.3824395640176715,
+    "draw_prob": 0.3291084670546298,
+    "away_win_prob": 0.288451968927699,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.37828049577772516
+    "confidence": 0.3824395640176715
   },
   {
     "match_id": 560672,
@@ -382,38 +122,12 @@
     "matchday": 14,
     "home_team": "Tottenham",
     "away_team": "Arsenal",
-    "home_win_prob": 0.30595469440167133,
-    "draw_prob": 0.4296496025106515,
-    "away_win_prob": 0.2643957030876772,
+    "home_win_prob": 0.30163124985782885,
+    "draw_prob": 0.4201703611884281,
+    "away_win_prob": 0.278198388953743,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.4296496025106515
-  },
-  {
-    "match_id": 560690,
-    "utc_date": "2026-12-12 15:00:00+00:00",
-    "matchday": 15,
-    "home_team": "Liverpool",
-    "away_team": "Leeds United",
-    "home_win_prob": 0.5938360652078453,
-    "draw_prob": 0.24595171644024438,
-    "away_win_prob": 0.16021221835191057,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5938360652078453
-  },
-  {
-    "match_id": 560691,
-    "utc_date": "2026-12-12 15:00:00+00:00",
-    "matchday": 15,
-    "home_team": "Fulham",
-    "away_team": "Brentford",
-    "home_win_prob": 0.5166991680544367,
-    "draw_prob": 0.21229965626541358,
-    "away_win_prob": 0.2710011756801499,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5166991680544367
+    "confidence": 0.4201703611884281
   },
   {
     "match_id": 560686,
@@ -421,12 +135,38 @@
     "matchday": 15,
     "home_team": "Ipswich Town",
     "away_team": "Newcastle",
-    "home_win_prob": 0.15232008634794036,
-    "draw_prob": 0.3202903841331367,
-    "away_win_prob": 0.527389529518923,
+    "home_win_prob": 0.1561172465106118,
+    "draw_prob": 0.2937319377404981,
+    "away_win_prob": 0.5501508157488904,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.527389529518923
+    "confidence": 0.5501508157488904
+  },
+  {
+    "match_id": 560690,
+    "utc_date": "2026-12-12 15:00:00+00:00",
+    "matchday": 15,
+    "home_team": "Liverpool",
+    "away_team": "Leeds United",
+    "home_win_prob": 0.5903630661670275,
+    "draw_prob": 0.24547779078544388,
+    "away_win_prob": 0.16415914304752874,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5903630661670275
+  },
+  {
+    "match_id": 560691,
+    "utc_date": "2026-12-12 15:00:00+00:00",
+    "matchday": 15,
+    "home_team": "Fulham",
+    "away_team": "Brentford",
+    "home_win_prob": 0.4040127090296864,
+    "draw_prob": 0.24100282073367063,
+    "away_win_prob": 0.3549844702366429,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4040127090296864
   },
   {
     "match_id": 560689,
@@ -434,38 +174,12 @@
     "matchday": 15,
     "home_team": "Man City",
     "away_team": "Chelsea",
-    "home_win_prob": 0.5191590324515526,
-    "draw_prob": 0.2300056001082956,
-    "away_win_prob": 0.250835367440152,
+    "home_win_prob": 0.5089216517093628,
+    "draw_prob": 0.2595592066711339,
+    "away_win_prob": 0.23151914161950377,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5191590324515526
-  },
-  {
-    "match_id": 560682,
-    "utc_date": "2026-12-13 14:00:00+00:00",
-    "matchday": 15,
-    "home_team": "Sunderland",
-    "away_team": "Nottingham",
-    "home_win_prob": 0.416339563551479,
-    "draw_prob": 0.2554565882462915,
-    "away_win_prob": 0.3282038482022298,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.416339563551479
-  },
-  {
-    "match_id": 560685,
-    "utc_date": "2026-12-13 14:00:00+00:00",
-    "matchday": 15,
-    "home_team": "Brighton Hove",
-    "away_team": "Everton",
-    "home_win_prob": 0.46617927068029696,
-    "draw_prob": 0.24390785681299165,
-    "away_win_prob": 0.2899128725067115,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.46617927068029696
+    "confidence": 0.5089216517093628
   },
   {
     "match_id": 560688,
@@ -473,12 +187,38 @@
     "matchday": 15,
     "home_team": "Arsenal",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.5538756292737238,
-    "draw_prob": 0.1859028313934786,
-    "away_win_prob": 0.26022153933279774,
+    "home_win_prob": 0.5531275716686436,
+    "draw_prob": 0.18554068451176658,
+    "away_win_prob": 0.26133174381959007,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5538756292737238
+    "confidence": 0.5531275716686436
+  },
+  {
+    "match_id": 560682,
+    "utc_date": "2026-12-13 14:00:00+00:00",
+    "matchday": 15,
+    "home_team": "Sunderland",
+    "away_team": "Nottingham",
+    "home_win_prob": 0.40073298658761497,
+    "draw_prob": 0.2568786896375541,
+    "away_win_prob": 0.3423883237748311,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.40073298658761497
+  },
+  {
+    "match_id": 560685,
+    "utc_date": "2026-12-13 14:00:00+00:00",
+    "matchday": 15,
+    "home_team": "Brighton Hove",
+    "away_team": "Everton",
+    "home_win_prob": 0.4078981568991161,
+    "draw_prob": 0.258632018411136,
+    "away_win_prob": 0.33346982468974806,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4078981568991161
   },
   {
     "match_id": 560687,
@@ -486,12 +226,12 @@
     "matchday": 15,
     "home_team": "Coventry City",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.4521887827019948,
-    "draw_prob": 0.24414935098859825,
-    "away_win_prob": 0.3036618663094073,
+    "home_win_prob": 0.5609234201817092,
+    "draw_prob": 0.2339729480478611,
+    "away_win_prob": 0.20510363177042976,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4521887827019948
+    "confidence": 0.5609234201817092
   },
   {
     "match_id": 560683,
@@ -499,12 +239,12 @@
     "matchday": 15,
     "home_team": "Crystal Palace",
     "away_team": "Man United",
-    "home_win_prob": 0.2935721582016849,
-    "draw_prob": 0.31985758059805863,
-    "away_win_prob": 0.3865702612002565,
+    "home_win_prob": 0.2953744580896849,
+    "draw_prob": 0.320541845985419,
+    "away_win_prob": 0.38408369592489605,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.3865702612002565
+    "confidence": 0.38408369592489605
   },
   {
     "match_id": 560684,
@@ -512,12 +252,12 @@
     "matchday": 15,
     "home_team": "Hull City",
     "away_team": "Tottenham",
-    "home_win_prob": 0.32297500279932456,
-    "draw_prob": 0.24228309061529887,
-    "away_win_prob": 0.43474190658537654,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.43474190658537654
+    "home_win_prob": 0.35405021834817846,
+    "draw_prob": 0.30189206613236513,
+    "away_win_prob": 0.34405771551945685,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.35405021834817846
   },
   {
     "match_id": 560695,
@@ -525,12 +265,12 @@
     "matchday": 16,
     "home_team": "Brentford",
     "away_team": "Newcastle",
-    "home_win_prob": 0.41081902817577304,
-    "draw_prob": 0.2834955973972898,
-    "away_win_prob": 0.30568537442693733,
+    "home_win_prob": 0.4243763485707771,
+    "draw_prob": 0.31507998064943105,
+    "away_win_prob": 0.2605436707797918,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.41081902817577304
+    "confidence": 0.4243763485707771
   },
   {
     "match_id": 560692,
@@ -538,12 +278,12 @@
     "matchday": 16,
     "home_team": "Leeds United",
     "away_team": "Fulham",
-    "home_win_prob": 0.4302414554947634,
-    "draw_prob": 0.250520938809826,
-    "away_win_prob": 0.3192376056954106,
+    "home_win_prob": 0.4621362603787709,
+    "draw_prob": 0.2562253315649943,
+    "away_win_prob": 0.28163840805623463,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4302414554947634
+    "confidence": 0.4621362603787709
   },
   {
     "match_id": 560696,
@@ -551,12 +291,12 @@
     "matchday": 16,
     "home_team": "Man City",
     "away_team": "Hull City",
-    "home_win_prob": 0.5320100098831423,
-    "draw_prob": 0.224995383468125,
-    "away_win_prob": 0.24299460664873268,
+    "home_win_prob": 0.5255222956058803,
+    "draw_prob": 0.2285313172144578,
+    "away_win_prob": 0.2459463871796619,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5320100098831423
+    "confidence": 0.5255222956058803
   },
   {
     "match_id": 560698,
@@ -564,12 +304,12 @@
     "matchday": 16,
     "home_team": "Bournemouth",
     "away_team": "Coventry City",
-    "home_win_prob": 0.4783853818469616,
-    "draw_prob": 0.30364980971230904,
-    "away_win_prob": 0.21796480844072946,
+    "home_win_prob": 0.43466500012056214,
+    "draw_prob": 0.3493264459603058,
+    "away_win_prob": 0.2160085539191321,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4783853818469616
+    "confidence": 0.43466500012056214
   },
   {
     "match_id": 560700,
@@ -577,25 +317,12 @@
     "matchday": 16,
     "home_team": "Liverpool",
     "away_team": "Tottenham",
-    "home_win_prob": 0.5662843868173417,
-    "draw_prob": 0.2308243455944895,
-    "away_win_prob": 0.20289126758816878,
+    "home_win_prob": 0.5649973128039188,
+    "draw_prob": 0.20968012772876643,
+    "away_win_prob": 0.22532255946731475,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5662843868173417
-  },
-  {
-    "match_id": 560697,
-    "utc_date": "2026-12-20 14:00:00+00:00",
-    "matchday": 16,
-    "home_team": "Sunderland",
-    "away_team": "Crystal Palace",
-    "home_win_prob": 0.5198435986224347,
-    "draw_prob": 0.2814148548380901,
-    "away_win_prob": 0.19874154653947523,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5198435986224347
+    "confidence": 0.5649973128039188
   },
   {
     "match_id": 560693,
@@ -603,12 +330,12 @@
     "matchday": 16,
     "home_team": "Brighton Hove",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.5243624073203285,
-    "draw_prob": 0.3034029145085231,
-    "away_win_prob": 0.17223467817114835,
+    "home_win_prob": 0.5238001160475789,
+    "draw_prob": 0.2996278907957701,
+    "away_win_prob": 0.176571993156651,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5243624073203285
+    "confidence": 0.5238001160475789
   },
   {
     "match_id": 560694,
@@ -616,12 +343,25 @@
     "matchday": 16,
     "home_team": "Nottingham",
     "away_team": "Everton",
-    "home_win_prob": 0.32061340355359613,
-    "draw_prob": 0.41798827849044345,
-    "away_win_prob": 0.2613983179559606,
+    "home_win_prob": 0.33041710842396815,
+    "draw_prob": 0.39050003555327606,
+    "away_win_prob": 0.27908285602275584,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.41798827849044345
+    "confidence": 0.39050003555327606
+  },
+  {
+    "match_id": 560697,
+    "utc_date": "2026-12-20 14:00:00+00:00",
+    "matchday": 16,
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "home_win_prob": 0.4907617013015363,
+    "draw_prob": 0.2855714661836827,
+    "away_win_prob": 0.22366683251478142,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4907617013015363
   },
   {
     "match_id": 560699,
@@ -629,12 +369,12 @@
     "matchday": 16,
     "home_team": "Arsenal",
     "away_team": "Man United",
-    "home_win_prob": 0.5326568806317816,
-    "draw_prob": 0.30602248822739375,
-    "away_win_prob": 0.1613206311408245,
+    "home_win_prob": 0.5128719480529446,
+    "draw_prob": 0.31901827469778643,
+    "away_win_prob": 0.16810977724926918,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5326568806317816
+    "confidence": 0.5128719480529446
   },
   {
     "match_id": 560701,
@@ -642,12 +382,12 @@
     "matchday": 16,
     "home_team": "Chelsea",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.47404918612124936,
-    "draw_prob": 0.19611410361992695,
-    "away_win_prob": 0.32983671025882394,
+    "home_win_prob": 0.4637156538884173,
+    "draw_prob": 0.19554498007814597,
+    "away_win_prob": 0.3407393660334368,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.47404918612124936
+    "confidence": 0.4637156538884173
   },
   {
     "match_id": 560702,
@@ -655,12 +395,12 @@
     "matchday": 17,
     "home_team": "Aston Villa",
     "away_team": "Leeds United",
-    "home_win_prob": 0.5158142134013062,
-    "draw_prob": 0.26413693847900477,
-    "away_win_prob": 0.2200488481196893,
+    "home_win_prob": 0.531205636968852,
+    "draw_prob": 0.23761778389355492,
+    "away_win_prob": 0.2311765791375932,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5158142134013062
+    "confidence": 0.531205636968852
   },
   {
     "match_id": 560705,
@@ -668,12 +408,12 @@
     "matchday": 17,
     "home_team": "Everton",
     "away_team": "Sunderland",
-    "home_win_prob": 0.3685706382982697,
-    "draw_prob": 0.35515554470018046,
-    "away_win_prob": 0.27627381700154996,
+    "home_win_prob": 0.38419105922594105,
+    "draw_prob": 0.3365738209204309,
+    "away_win_prob": 0.2792351198536282,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3685706382982697
+    "confidence": 0.38419105922594105
   },
   {
     "match_id": 560708,
@@ -681,12 +421,12 @@
     "matchday": 17,
     "home_team": "Fulham",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.5165459091989163,
-    "draw_prob": 0.22286606942228773,
-    "away_win_prob": 0.26058802137879605,
+    "home_win_prob": 0.4402016645654953,
+    "draw_prob": 0.23776588454631117,
+    "away_win_prob": 0.32203245088819366,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5165459091989163
+    "confidence": 0.4402016645654953
   },
   {
     "match_id": 560709,
@@ -694,12 +434,12 @@
     "matchday": 17,
     "home_team": "Tottenham",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.42148028297053075,
-    "draw_prob": 0.29840281606335917,
-    "away_win_prob": 0.2801169009661101,
+    "home_win_prob": 0.40512466857846774,
+    "draw_prob": 0.3309461835608581,
+    "away_win_prob": 0.2639291478606742,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.42148028297053075
+    "confidence": 0.40512466857846774
   },
   {
     "match_id": 560711,
@@ -707,12 +447,12 @@
     "matchday": 17,
     "home_team": "Ipswich Town",
     "away_team": "Brentford",
-    "home_win_prob": 0.16423752496445976,
-    "draw_prob": 0.29071914957864536,
-    "away_win_prob": 0.545043325456895,
+    "home_win_prob": 0.14872439097956472,
+    "draw_prob": 0.2721128978704775,
+    "away_win_prob": 0.5791627111499581,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.545043325456895
+    "confidence": 0.5791627111499581
   },
   {
     "match_id": 560710,
@@ -720,12 +460,12 @@
     "matchday": 17,
     "home_team": "Hull City",
     "away_team": "Liverpool",
-    "home_win_prob": 0.2545226335490167,
-    "draw_prob": 0.21677832440891737,
-    "away_win_prob": 0.5286990420420661,
+    "home_win_prob": 0.30305547428650526,
+    "draw_prob": 0.26768279748101537,
+    "away_win_prob": 0.4292617282324794,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.5286990420420661
+    "confidence": 0.4292617282324794
   },
   {
     "match_id": 560707,
@@ -733,12 +473,12 @@
     "matchday": 17,
     "home_team": "Newcastle",
     "away_team": "Man City",
-    "home_win_prob": 0.3919402271933267,
-    "draw_prob": 0.2685375698474265,
-    "away_win_prob": 0.3395222029592471,
+    "home_win_prob": 0.396143411601796,
+    "draw_prob": 0.2692207402804789,
+    "away_win_prob": 0.3346358481177252,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3919402271933267
+    "confidence": 0.396143411601796
   },
   {
     "match_id": 560706,
@@ -746,12 +486,12 @@
     "matchday": 17,
     "home_team": "Coventry City",
     "away_team": "Chelsea",
-    "home_win_prob": 0.4433925619169478,
-    "draw_prob": 0.25432493349752355,
-    "away_win_prob": 0.302282504585529,
+    "home_win_prob": 0.5800832815278596,
+    "draw_prob": 0.23053808882075277,
+    "away_win_prob": 0.18937862965138755,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4433925619169478
+    "confidence": 0.5800832815278596
   },
   {
     "match_id": 560703,
@@ -759,12 +499,12 @@
     "matchday": 17,
     "home_team": "Man United",
     "away_team": "Nottingham",
-    "home_win_prob": 0.3425969566303393,
-    "draw_prob": 0.255173302666573,
-    "away_win_prob": 0.40222974070308803,
+    "home_win_prob": 0.34743279561107665,
+    "draw_prob": 0.21688098699099306,
+    "away_win_prob": 0.43568621739793045,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.40222974070308803
+    "confidence": 0.43568621739793045
   },
   {
     "match_id": 560704,
@@ -772,12 +512,12 @@
     "matchday": 17,
     "home_team": "Crystal Palace",
     "away_team": "Arsenal",
-    "home_win_prob": 0.15665122632328174,
-    "draw_prob": 0.30276829791125087,
-    "away_win_prob": 0.5405804757654674,
+    "home_win_prob": 0.2143041496253663,
+    "draw_prob": 0.2892499780530739,
+    "away_win_prob": 0.4964458723215602,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.5405804757654674
+    "confidence": 0.4964458723215602
   },
   {
     "match_id": 560716,
@@ -785,12 +525,12 @@
     "matchday": 18,
     "home_team": "Hull City",
     "away_team": "Leeds United",
-    "home_win_prob": 0.4051239201398905,
-    "draw_prob": 0.2364433776675109,
-    "away_win_prob": 0.35843270219259915,
+    "home_win_prob": 0.4086670812711408,
+    "draw_prob": 0.2781558628422334,
+    "away_win_prob": 0.31317705588662603,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4051239201398905
+    "confidence": 0.4086670812711408
   },
   {
     "match_id": 560719,
@@ -798,12 +538,12 @@
     "matchday": 18,
     "home_team": "Tottenham",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.4185688439293248,
-    "draw_prob": 0.3344820999741699,
-    "away_win_prob": 0.2469490560965053,
+    "home_win_prob": 0.3904712154746692,
+    "draw_prob": 0.31870658223228043,
+    "away_win_prob": 0.29082220229305067,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4185688439293248
+    "confidence": 0.3904712154746692
   },
   {
     "match_id": 560720,
@@ -811,38 +551,12 @@
     "matchday": 18,
     "home_team": "Everton",
     "away_team": "Man City",
-    "home_win_prob": 0.282631580536791,
-    "draw_prob": 0.36303246835845043,
-    "away_win_prob": 0.35433595110475885,
-    "predicted_result": "D",
-    "predicted_result_display": "Draw",
-    "confidence": 0.36303246835845043
-  },
-  {
-    "match_id": 560717,
-    "utc_date": "2026-12-30 19:30:00+00:00",
-    "matchday": 18,
-    "home_team": "Man United",
-    "away_team": "Sunderland",
-    "home_win_prob": 0.4365846755103643,
-    "draw_prob": 0.2775221814049285,
-    "away_win_prob": 0.2858931430847074,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4365846755103643
-  },
-  {
-    "match_id": 560715,
-    "utc_date": "2026-12-30 19:30:00+00:00",
-    "matchday": 18,
-    "home_team": "Newcastle",
-    "away_team": "Nottingham",
-    "home_win_prob": 0.5074955020545384,
-    "draw_prob": 0.2228698179494078,
-    "away_win_prob": 0.26963467999605417,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5074955020545384
+    "home_win_prob": 0.2523403012075368,
+    "draw_prob": 0.35326967610284854,
+    "away_win_prob": 0.39439002268961476,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.39439002268961476
   },
   {
     "match_id": 560721,
@@ -850,25 +564,38 @@
     "matchday": 18,
     "home_team": "Crystal Palace",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.21488803603099516,
-    "draw_prob": 0.3111325191369726,
-    "away_win_prob": 0.473979444832032,
+    "home_win_prob": 0.24699724466360495,
+    "draw_prob": 0.2941653109539934,
+    "away_win_prob": 0.4588374443824014,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.473979444832032
+    "confidence": 0.4588374443824014
   },
   {
-    "match_id": 560712,
+    "match_id": 560717,
     "utc_date": "2026-12-30 19:30:00+00:00",
     "matchday": 18,
-    "home_team": "Fulham",
-    "away_team": "Arsenal",
-    "home_win_prob": 0.3257173667939191,
-    "draw_prob": 0.306405416450788,
-    "away_win_prob": 0.3678772167552931,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.3678772167552931
+    "home_team": "Man United",
+    "away_team": "Sunderland",
+    "home_win_prob": 0.43203613421729514,
+    "draw_prob": 0.2572941713062744,
+    "away_win_prob": 0.3106696944764305,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.43203613421729514
+  },
+  {
+    "match_id": 560715,
+    "utc_date": "2026-12-30 19:30:00+00:00",
+    "matchday": 18,
+    "home_team": "Newcastle",
+    "away_team": "Nottingham",
+    "home_win_prob": 0.553767029400418,
+    "draw_prob": 0.20278881390617853,
+    "away_win_prob": 0.24344415669340377,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.553767029400418
   },
   {
     "match_id": 560713,
@@ -876,12 +603,25 @@
     "matchday": 18,
     "home_team": "Coventry City",
     "away_team": "Brentford",
-    "home_win_prob": 0.45562919512228833,
-    "draw_prob": 0.2367140778963531,
-    "away_win_prob": 0.30765672698135904,
+    "home_win_prob": 0.5162301214300637,
+    "draw_prob": 0.24029146071028007,
+    "away_win_prob": 0.24347841785965652,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.45562919512228833
+    "confidence": 0.5162301214300637
+  },
+  {
+    "match_id": 560712,
+    "utc_date": "2026-12-30 19:30:00+00:00",
+    "matchday": 18,
+    "home_team": "Fulham",
+    "away_team": "Arsenal",
+    "home_win_prob": 0.2807416674806704,
+    "draw_prob": 0.22782654818009607,
+    "away_win_prob": 0.4914317843392338,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.4914317843392338
   },
   {
     "match_id": 560714,
@@ -889,12 +629,12 @@
     "matchday": 18,
     "home_team": "Aston Villa",
     "away_team": "Liverpool",
-    "home_win_prob": 0.49427967302189424,
-    "draw_prob": 0.21168787402624087,
-    "away_win_prob": 0.2940324529518647,
+    "home_win_prob": 0.486798365547646,
+    "draw_prob": 0.1881373878249868,
+    "away_win_prob": 0.32506424662736744,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.49427967302189424
+    "confidence": 0.486798365547646
   },
   {
     "match_id": 560718,
@@ -902,12 +642,12 @@
     "matchday": 18,
     "home_team": "Ipswich Town",
     "away_team": "Chelsea",
-    "home_win_prob": 0.19642172747147854,
-    "draw_prob": 0.28668103947914203,
-    "away_win_prob": 0.5168972330493795,
+    "home_win_prob": 0.21431282301730226,
+    "draw_prob": 0.28471555353515315,
+    "away_win_prob": 0.5009716234475448,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.5168972330493795
+    "confidence": 0.5009716234475448
   },
   {
     "match_id": 560724,
@@ -915,12 +655,12 @@
     "matchday": 19,
     "home_team": "Leeds United",
     "away_team": "Everton",
-    "home_win_prob": 0.44821792668759175,
-    "draw_prob": 0.2802956609472222,
-    "away_win_prob": 0.27148641236518645,
+    "home_win_prob": 0.49786201676195907,
+    "draw_prob": 0.242778678311368,
+    "away_win_prob": 0.259359304926673,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.44821792668759175
+    "confidence": 0.49786201676195907
   },
   {
     "match_id": 560730,
@@ -928,12 +668,12 @@
     "matchday": 19,
     "home_team": "Brighton Hove",
     "away_team": "Man United",
-    "home_win_prob": 0.4719777006910055,
-    "draw_prob": 0.3102571868311578,
-    "away_win_prob": 0.21776511247783664,
+    "home_win_prob": 0.45603978095660574,
+    "draw_prob": 0.257420932380951,
+    "away_win_prob": 0.2865392866624435,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4719777006910055
+    "confidence": 0.45603978095660574
   },
   {
     "match_id": 560723,
@@ -941,12 +681,12 @@
     "matchday": 19,
     "home_team": "Brentford",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.3593554538584868,
-    "draw_prob": 0.38231561908859346,
-    "away_win_prob": 0.2583289270529198,
+    "home_win_prob": 0.3615235554640751,
+    "draw_prob": 0.4323310146879003,
+    "away_win_prob": 0.20614542984802425,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.38231561908859346
+    "confidence": 0.4323310146879003
   },
   {
     "match_id": 560725,
@@ -954,12 +694,12 @@
     "matchday": 19,
     "home_team": "Arsenal",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.6322572583750645,
-    "draw_prob": 0.23635068197515,
-    "away_win_prob": 0.13139205964978554,
+    "home_win_prob": 0.6232784185536765,
+    "draw_prob": 0.24389728156151627,
+    "away_win_prob": 0.1328242998848075,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.6322572583750645
+    "confidence": 0.6232784185536765
   },
   {
     "match_id": 560726,
@@ -967,12 +707,12 @@
     "matchday": 19,
     "home_team": "Sunderland",
     "away_team": "Hull City",
-    "home_win_prob": 0.4859584681353284,
-    "draw_prob": 0.22748783832708144,
-    "away_win_prob": 0.2865536935375906,
+    "home_win_prob": 0.4271623083896474,
+    "draw_prob": 0.23828898584784855,
+    "away_win_prob": 0.3345487057625045,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4859584681353284
+    "confidence": 0.4271623083896474
   },
   {
     "match_id": 560727,
@@ -980,12 +720,12 @@
     "matchday": 19,
     "home_team": "Liverpool",
     "away_team": "Coventry City",
-    "home_win_prob": 0.6615849453622125,
-    "draw_prob": 0.1997194074073001,
-    "away_win_prob": 0.13869564723048744,
+    "home_win_prob": 0.6517926843485946,
+    "draw_prob": 0.2192312151870897,
+    "away_win_prob": 0.12897610046431573,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.6615849453622125
+    "confidence": 0.6517926843485946
   },
   {
     "match_id": 560729,
@@ -993,12 +733,12 @@
     "matchday": 19,
     "home_team": "Nottingham",
     "away_team": "Fulham",
-    "home_win_prob": 0.3143118923742682,
-    "draw_prob": 0.37730830284722394,
-    "away_win_prob": 0.3083798047785077,
+    "home_win_prob": 0.3196851162124927,
+    "draw_prob": 0.40633139255333106,
+    "away_win_prob": 0.27398349123417626,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.37730830284722394
+    "confidence": 0.40633139255333106
   },
   {
     "match_id": 560722,
@@ -1006,12 +746,12 @@
     "matchday": 19,
     "home_team": "Bournemouth",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.37456519623469814,
-    "draw_prob": 0.37221724582952687,
-    "away_win_prob": 0.253217557935775,
+    "home_win_prob": 0.4011868559454937,
+    "draw_prob": 0.3455563599422252,
+    "away_win_prob": 0.25325678411228125,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.37456519623469814
+    "confidence": 0.4011868559454937
   },
   {
     "match_id": 560728,
@@ -1019,12 +759,12 @@
     "matchday": 19,
     "home_team": "Chelsea",
     "away_team": "Newcastle",
-    "home_win_prob": 0.4650251075952888,
-    "draw_prob": 0.21777388317975951,
-    "away_win_prob": 0.31720100922495204,
+    "home_win_prob": 0.4908184627035218,
+    "draw_prob": 0.19144963561291667,
+    "away_win_prob": 0.31773190168356175,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4650251075952888
+    "confidence": 0.4908184627035218
   },
   {
     "match_id": 560731,
@@ -1032,25 +772,12 @@
     "matchday": 19,
     "home_team": "Man City",
     "away_team": "Tottenham",
-    "home_win_prob": 0.48395328309203706,
-    "draw_prob": 0.19611754500755627,
-    "away_win_prob": 0.3199291719004068,
+    "home_win_prob": 0.5204609923179826,
+    "draw_prob": 0.18148332392432284,
+    "away_win_prob": 0.298055683757695,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.48395328309203706
-  },
-  {
-    "match_id": 560736,
-    "utc_date": "2027-01-05 19:30:00+00:00",
-    "matchday": 20,
-    "home_team": "Nottingham",
-    "away_team": "Hull City",
-    "home_win_prob": 0.40966241193668507,
-    "draw_prob": 0.3186562202023231,
-    "away_win_prob": 0.27168136786099206,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.40966241193668507
+    "confidence": 0.5204609923179826
   },
   {
     "match_id": 560738,
@@ -1058,12 +785,25 @@
     "matchday": 20,
     "home_team": "Everton",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.35547526285495573,
-    "draw_prob": 0.30986744534985733,
-    "away_win_prob": 0.33465729179518716,
+    "home_win_prob": 0.34223839493050634,
+    "draw_prob": 0.38177469706579914,
+    "away_win_prob": 0.2759869080036947,
+    "predicted_result": "D",
+    "predicted_result_display": "Draw",
+    "confidence": 0.38177469706579914
+  },
+  {
+    "match_id": 560736,
+    "utc_date": "2027-01-05 19:30:00+00:00",
+    "matchday": 20,
+    "home_team": "Nottingham",
+    "away_team": "Hull City",
+    "home_win_prob": 0.3719272092382953,
+    "draw_prob": 0.3346287956382125,
+    "away_win_prob": 0.2934439951234925,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.35547526285495573
+    "confidence": 0.3719272092382953
   },
   {
     "match_id": 560732,
@@ -1071,12 +811,12 @@
     "matchday": 20,
     "home_team": "Arsenal",
     "away_team": "Brentford",
-    "home_win_prob": 0.6326355113891124,
-    "draw_prob": 0.198781436321681,
-    "away_win_prob": 0.16858305228920656,
+    "home_win_prob": 0.5890031141118676,
+    "draw_prob": 0.18754675655626885,
+    "away_win_prob": 0.22345012933186378,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.6326355113891124
+    "confidence": 0.5890031141118676
   },
   {
     "match_id": 560735,
@@ -1084,12 +824,12 @@
     "matchday": 20,
     "home_team": "Brighton Hove",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.47960712277715956,
-    "draw_prob": 0.23115105382750156,
-    "away_win_prob": 0.28924182339533877,
+    "home_win_prob": 0.42498376125408754,
+    "draw_prob": 0.231905030653134,
+    "away_win_prob": 0.3431112080927786,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.47960712277715956
+    "confidence": 0.42498376125408754
   },
   {
     "match_id": 560739,
@@ -1097,12 +837,12 @@
     "matchday": 20,
     "home_team": "Sunderland",
     "away_team": "Liverpool",
-    "home_win_prob": 0.2847545577720837,
-    "draw_prob": 0.23401734887730338,
-    "away_win_prob": 0.4812280933506129,
+    "home_win_prob": 0.3318271280970339,
+    "draw_prob": 0.23863648813804353,
+    "away_win_prob": 0.4295363837649223,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.4812280933506129
+    "confidence": 0.4295363837649223
   },
   {
     "match_id": 560737,
@@ -1110,12 +850,12 @@
     "matchday": 20,
     "home_team": "Fulham",
     "away_team": "Tottenham",
-    "home_win_prob": 0.48415737922198543,
-    "draw_prob": 0.24513482294354474,
-    "away_win_prob": 0.27070779783446997,
+    "home_win_prob": 0.430285542650498,
+    "draw_prob": 0.22660427427834973,
+    "away_win_prob": 0.34311018307115226,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.48415737922198543
+    "confidence": 0.430285542650498
   },
   {
     "match_id": 560740,
@@ -1123,12 +863,12 @@
     "matchday": 20,
     "home_team": "Crystal Palace",
     "away_team": "Chelsea",
-    "home_win_prob": 0.24447040686999524,
-    "draw_prob": 0.3612484969698705,
-    "away_win_prob": 0.39428109616013446,
+    "home_win_prob": 0.24330216743929595,
+    "draw_prob": 0.37625823080356613,
+    "away_win_prob": 0.38043960175713815,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.39428109616013446
+    "confidence": 0.38043960175713815
   },
   {
     "match_id": 560741,
@@ -1136,12 +876,12 @@
     "matchday": 20,
     "home_team": "Ipswich Town",
     "away_team": "Coventry City",
-    "home_win_prob": 0.3890869832468939,
-    "draw_prob": 0.19640782278069388,
-    "away_win_prob": 0.41450519397241226,
+    "home_win_prob": 0.31460439182034666,
+    "draw_prob": 0.20890407847043807,
+    "away_win_prob": 0.47649152970921527,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.41450519397241226
+    "confidence": 0.47649152970921527
   },
   {
     "match_id": 560733,
@@ -1149,12 +889,12 @@
     "matchday": 20,
     "home_team": "Leeds United",
     "away_team": "Man City",
-    "home_win_prob": 0.3634545720882745,
-    "draw_prob": 0.2714580405520188,
-    "away_win_prob": 0.36508738735970675,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.36508738735970675
+    "home_win_prob": 0.3696728003913307,
+    "draw_prob": 0.269683896400075,
+    "away_win_prob": 0.3606433032085943,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.3696728003913307
   },
   {
     "match_id": 560734,
@@ -1162,12 +902,12 @@
     "matchday": 20,
     "home_team": "Man United",
     "away_team": "Newcastle",
-    "home_win_prob": 0.3339134469230077,
-    "draw_prob": 0.24127281002413586,
-    "away_win_prob": 0.4248137430528567,
+    "home_win_prob": 0.3466000512408434,
+    "draw_prob": 0.231961561608221,
+    "away_win_prob": 0.42143838715093573,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.4248137430528567
+    "confidence": 0.42143838715093573
   },
   {
     "match_id": 560748,
@@ -1175,64 +915,12 @@
     "matchday": 21,
     "home_team": "Coventry City",
     "away_team": "Everton",
-    "home_win_prob": 0.4144187507845413,
-    "draw_prob": 0.2685975931642403,
-    "away_win_prob": 0.3169836560512185,
+    "home_win_prob": 0.5172298645680606,
+    "draw_prob": 0.2402657178791908,
+    "away_win_prob": 0.24250441755274887,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4144187507845413
-  },
-  {
-    "match_id": 560744,
-    "utc_date": "2027-01-16 15:00:00+00:00",
-    "matchday": 21,
-    "home_team": "Chelsea",
-    "away_team": "Sunderland",
-    "home_win_prob": 0.4260805712526692,
-    "draw_prob": 0.2899805559274458,
-    "away_win_prob": 0.28393887281988506,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4260805712526692
-  },
-  {
-    "match_id": 560749,
-    "utc_date": "2027-01-16 15:00:00+00:00",
-    "matchday": 21,
-    "home_team": "Liverpool",
-    "away_team": "Crystal Palace",
-    "home_win_prob": 0.4273669465823155,
-    "draw_prob": 0.4121913977736832,
-    "away_win_prob": 0.16044165564400115,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4273669465823155
-  },
-  {
-    "match_id": 560750,
-    "utc_date": "2027-01-16 15:00:00+00:00",
-    "matchday": 21,
-    "home_team": "Hull City",
-    "away_team": "Arsenal",
-    "home_win_prob": 0.1848878400455841,
-    "draw_prob": 0.22597061847162894,
-    "away_win_prob": 0.5891415414827872,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.5891415414827872
-  },
-  {
-    "match_id": 560751,
-    "utc_date": "2027-01-16 15:00:00+00:00",
-    "matchday": 21,
-    "home_team": "Newcastle",
-    "away_team": "Fulham",
-    "home_win_prob": 0.5021119590448492,
-    "draw_prob": 0.20013017996797675,
-    "away_win_prob": 0.29775786098717427,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5021119590448492
+    "confidence": 0.5172298645680606
   },
   {
     "match_id": 560743,
@@ -1240,12 +928,64 @@
     "matchday": 21,
     "home_team": "Man City",
     "away_team": "Nottingham",
-    "home_win_prob": 0.457081016881163,
-    "draw_prob": 0.2503248085996815,
-    "away_win_prob": 0.29259417451915565,
+    "home_win_prob": 0.533268339409628,
+    "draw_prob": 0.19048043415192206,
+    "away_win_prob": 0.27625122643845,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.457081016881163
+    "confidence": 0.533268339409628
+  },
+  {
+    "match_id": 560744,
+    "utc_date": "2027-01-16 15:00:00+00:00",
+    "matchday": 21,
+    "home_team": "Chelsea",
+    "away_team": "Sunderland",
+    "home_win_prob": 0.42040457127166625,
+    "draw_prob": 0.27173528703926614,
+    "away_win_prob": 0.3078601416890677,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.42040457127166625
+  },
+  {
+    "match_id": 560749,
+    "utc_date": "2027-01-16 15:00:00+00:00",
+    "matchday": 21,
+    "home_team": "Liverpool",
+    "away_team": "Crystal Palace",
+    "home_win_prob": 0.4360154314554674,
+    "draw_prob": 0.3982363323904346,
+    "away_win_prob": 0.16574823615409776,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4360154314554674
+  },
+  {
+    "match_id": 560750,
+    "utc_date": "2027-01-16 15:00:00+00:00",
+    "matchday": 21,
+    "home_team": "Hull City",
+    "away_team": "Arsenal",
+    "home_win_prob": 0.23782241935351467,
+    "draw_prob": 0.27371150404999844,
+    "away_win_prob": 0.488466076596487,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.488466076596487
+  },
+  {
+    "match_id": 560751,
+    "utc_date": "2027-01-16 15:00:00+00:00",
+    "matchday": 21,
+    "home_team": "Newcastle",
+    "away_team": "Fulham",
+    "home_win_prob": 0.5024181043329433,
+    "draw_prob": 0.23078087810743486,
+    "away_win_prob": 0.26680101755962204,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5024181043329433
   },
   {
     "match_id": 560746,
@@ -1253,12 +993,12 @@
     "matchday": 21,
     "home_team": "Aston Villa",
     "away_team": "Man United",
-    "home_win_prob": 0.446567282819138,
-    "draw_prob": 0.3327686433792914,
-    "away_win_prob": 0.2206640738015706,
+    "home_win_prob": 0.41330001382119996,
+    "draw_prob": 0.34624844703103214,
+    "away_win_prob": 0.2404515391477683,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.446567282819138
+    "confidence": 0.41330001382119996
   },
   {
     "match_id": 560742,
@@ -1266,12 +1006,12 @@
     "matchday": 21,
     "home_team": "Bournemouth",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.43181582782597167,
-    "draw_prob": 0.33349056087199797,
-    "away_win_prob": 0.23469361130203,
+    "home_win_prob": 0.49546627564041473,
+    "draw_prob": 0.3130834625216513,
+    "away_win_prob": 0.19145026183793398,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.43181582782597167
+    "confidence": 0.49546627564041473
   },
   {
     "match_id": 560747,
@@ -1279,12 +1019,12 @@
     "matchday": 21,
     "home_team": "Tottenham",
     "away_team": "Leeds United",
-    "home_win_prob": 0.4278124504825934,
-    "draw_prob": 0.3243626359233265,
-    "away_win_prob": 0.24782491359407985,
+    "home_win_prob": 0.4291410224025773,
+    "draw_prob": 0.3116487627154532,
+    "away_win_prob": 0.2592102148819695,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4278124504825934
+    "confidence": 0.4291410224025773
   },
   {
     "match_id": 560745,
@@ -1292,25 +1032,12 @@
     "matchday": 21,
     "home_team": "Brentford",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.38560781818676476,
-    "draw_prob": 0.30878516677599765,
-    "away_win_prob": 0.3056070150372377,
+    "home_win_prob": 0.3824083122828247,
+    "draw_prob": 0.3461385632657239,
+    "away_win_prob": 0.27145312445145153,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.38560781818676476
-  },
-  {
-    "match_id": 560758,
-    "utc_date": "2027-01-23 15:00:00+00:00",
-    "matchday": 22,
-    "home_team": "Fulham",
-    "away_team": "Aston Villa",
-    "home_win_prob": 0.46335862292723073,
-    "draw_prob": 0.268760194669752,
-    "away_win_prob": 0.2678811824030175,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.46335862292723073
+    "confidence": 0.3824083122828247
   },
   {
     "match_id": 560752,
@@ -1318,12 +1045,25 @@
     "matchday": 22,
     "home_team": "Ipswich Town",
     "away_team": "Hull City",
-    "home_win_prob": 0.3218923421619035,
-    "draw_prob": 0.20142879360618257,
-    "away_win_prob": 0.47667886423191386,
+    "home_win_prob": 0.28351196898969205,
+    "draw_prob": 0.20569212624802002,
+    "away_win_prob": 0.510795904762288,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.47667886423191386
+    "confidence": 0.510795904762288
+  },
+  {
+    "match_id": 560758,
+    "utc_date": "2027-01-23 15:00:00+00:00",
+    "matchday": 22,
+    "home_team": "Fulham",
+    "away_team": "Aston Villa",
+    "home_win_prob": 0.4060265723069714,
+    "draw_prob": 0.2759543990528696,
+    "away_win_prob": 0.31801902864015913,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4060265723069714
   },
   {
     "match_id": 560756,
@@ -1331,12 +1071,12 @@
     "matchday": 22,
     "home_team": "Arsenal",
     "away_team": "Newcastle",
-    "home_win_prob": 0.5232679590791115,
-    "draw_prob": 0.2295105454526374,
-    "away_win_prob": 0.2472214954682511,
+    "home_win_prob": 0.5690058102218168,
+    "draw_prob": 0.1980803678088662,
+    "away_win_prob": 0.23291382196931704,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5232679590791115
+    "confidence": 0.5690058102218168
   },
   {
     "match_id": 560760,
@@ -1344,12 +1084,12 @@
     "matchday": 22,
     "home_team": "Brighton Hove",
     "away_team": "Man City",
-    "home_win_prob": 0.398271261291147,
-    "draw_prob": 0.26271200303660824,
-    "away_win_prob": 0.3390167356722448,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.398271261291147
+    "home_win_prob": 0.3388834624080069,
+    "draw_prob": 0.2248702695443544,
+    "away_win_prob": 0.43624626804763883,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.43624626804763883
   },
   {
     "match_id": 560753,
@@ -1357,12 +1097,12 @@
     "matchday": 22,
     "home_team": "Everton",
     "away_team": "Brentford",
-    "home_win_prob": 0.35746694287695874,
-    "draw_prob": 0.3090096535232098,
-    "away_win_prob": 0.33352340359983157,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.35746694287695874
+    "home_win_prob": 0.3491879310157035,
+    "draw_prob": 0.3005227727488364,
+    "away_win_prob": 0.3502892962354602,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.3502892962354602
   },
   {
     "match_id": 560754,
@@ -1370,12 +1110,12 @@
     "matchday": 22,
     "home_team": "Sunderland",
     "away_team": "Coventry City",
-    "home_win_prob": 0.5062188816611247,
-    "draw_prob": 0.20598682427975035,
-    "away_win_prob": 0.2877942940591253,
+    "home_win_prob": 0.4665320823831173,
+    "draw_prob": 0.23762962174482807,
+    "away_win_prob": 0.2958382958720551,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5062188816611247
+    "confidence": 0.4665320823831173
   },
   {
     "match_id": 560755,
@@ -1383,12 +1123,12 @@
     "matchday": 22,
     "home_team": "Nottingham",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.3022963694215053,
-    "draw_prob": 0.3546284506648227,
-    "away_win_prob": 0.3430751799136719,
-    "predicted_result": "D",
-    "predicted_result_display": "Draw",
-    "confidence": 0.3546284506648227
+    "home_win_prob": 0.30694397596111683,
+    "draw_prob": 0.3372609706365543,
+    "away_win_prob": 0.3557950534023291,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.3557950534023291
   },
   {
     "match_id": 560761,
@@ -1396,12 +1136,12 @@
     "matchday": 22,
     "home_team": "Crystal Palace",
     "away_team": "Tottenham",
-    "home_win_prob": 0.21909213990291437,
-    "draw_prob": 0.3010201850506481,
-    "away_win_prob": 0.47988767504643726,
+    "home_win_prob": 0.2346265122210763,
+    "draw_prob": 0.27814652156084263,
+    "away_win_prob": 0.4872269662180809,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.47988767504643726
+    "confidence": 0.4872269662180809
   },
   {
     "match_id": 560759,
@@ -1409,12 +1149,12 @@
     "matchday": 22,
     "home_team": "Man United",
     "away_team": "Liverpool",
-    "home_win_prob": 0.2777086291131795,
-    "draw_prob": 0.2332835768642106,
-    "away_win_prob": 0.48900779402260985,
+    "home_win_prob": 0.3166166853360628,
+    "draw_prob": 0.2405138062994917,
+    "away_win_prob": 0.4428695083644458,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.48900779402260985
+    "confidence": 0.4428695083644458
   },
   {
     "match_id": 560757,
@@ -1422,12 +1162,12 @@
     "matchday": 22,
     "home_team": "Leeds United",
     "away_team": "Chelsea",
-    "home_win_prob": 0.47586915630284915,
-    "draw_prob": 0.25430981140405373,
-    "away_win_prob": 0.2698210322930974,
+    "home_win_prob": 0.5284142714152446,
+    "draw_prob": 0.2320409507361152,
+    "away_win_prob": 0.2395447778486403,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.47586915630284915
+    "confidence": 0.5284142714152446
   },
   {
     "match_id": 560769,
@@ -1435,12 +1175,12 @@
     "matchday": 23,
     "home_team": "Liverpool",
     "away_team": "Everton",
-    "home_win_prob": 0.4949500395746317,
-    "draw_prob": 0.2721416195127724,
-    "away_win_prob": 0.23290834091259607,
+    "home_win_prob": 0.5427000394733074,
+    "draw_prob": 0.2305084130329072,
+    "away_win_prob": 0.22679154749378547,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4949500395746317
+    "confidence": 0.5427000394733074
   },
   {
     "match_id": 560764,
@@ -1448,12 +1188,12 @@
     "matchday": 23,
     "home_team": "Newcastle",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.49474502187366687,
-    "draw_prob": 0.19377368205663337,
-    "away_win_prob": 0.3114812960697002,
+    "home_win_prob": 0.5225643759126146,
+    "draw_prob": 0.186497010830504,
+    "away_win_prob": 0.29093861325688164,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.49474502187366687
+    "confidence": 0.5225643759126146
   },
   {
     "match_id": 560771,
@@ -1461,12 +1201,12 @@
     "matchday": 23,
     "home_team": "Aston Villa",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.5437977175100184,
-    "draw_prob": 0.2842211453137079,
-    "away_win_prob": 0.17198113717627386,
+    "home_win_prob": 0.5050005902347434,
+    "draw_prob": 0.295718468416968,
+    "away_win_prob": 0.19928094134828886,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5437977175100184
+    "confidence": 0.5050005902347434
   },
   {
     "match_id": 560768,
@@ -1474,12 +1214,12 @@
     "matchday": 23,
     "home_team": "Chelsea",
     "away_team": "Nottingham",
-    "home_win_prob": 0.4515254129529932,
-    "draw_prob": 0.2387110774622972,
-    "away_win_prob": 0.30976350958471005,
+    "home_win_prob": 0.47912932886809656,
+    "draw_prob": 0.1964985374319261,
+    "away_win_prob": 0.32437213369997736,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4515254129529932
+    "confidence": 0.47912932886809656
   },
   {
     "match_id": 560762,
@@ -1487,12 +1227,12 @@
     "matchday": 23,
     "home_team": "Tottenham",
     "away_team": "Sunderland",
-    "home_win_prob": 0.3973922591384532,
-    "draw_prob": 0.33373932742325635,
-    "away_win_prob": 0.26886841343829043,
+    "home_win_prob": 0.3942922642468495,
+    "draw_prob": 0.3006907583040999,
+    "away_win_prob": 0.3050169774490507,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3973922591384532
+    "confidence": 0.3942922642468495
   },
   {
     "match_id": 560765,
@@ -1500,12 +1240,12 @@
     "matchday": 23,
     "home_team": "Hull City",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.5182916751587292,
-    "draw_prob": 0.3036697789788928,
-    "away_win_prob": 0.17803854586237805,
+    "home_win_prob": 0.4998781162794314,
+    "draw_prob": 0.3259724362744567,
+    "away_win_prob": 0.17414944744611188,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5182916751587292
+    "confidence": 0.4998781162794314
   },
   {
     "match_id": 560766,
@@ -1513,12 +1253,12 @@
     "matchday": 23,
     "home_team": "Coventry City",
     "away_team": "Leeds United",
-    "home_win_prob": 0.4852061344165451,
-    "draw_prob": 0.23883949815544325,
-    "away_win_prob": 0.2759543674280117,
+    "home_win_prob": 0.5043842827445215,
+    "draw_prob": 0.21421109699184968,
+    "away_win_prob": 0.2814046202636291,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4852061344165451
+    "confidence": 0.5043842827445215
   },
   {
     "match_id": 560767,
@@ -1526,12 +1266,12 @@
     "matchday": 23,
     "home_team": "Bournemouth",
     "away_team": "Fulham",
-    "home_win_prob": 0.395484265567254,
-    "draw_prob": 0.3530082324800193,
-    "away_win_prob": 0.2515075019527266,
+    "home_win_prob": 0.4264811928768667,
+    "draw_prob": 0.33045267334005396,
+    "away_win_prob": 0.24306613378307929,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.395484265567254
+    "confidence": 0.4264811928768667
   },
   {
     "match_id": 560770,
@@ -1539,12 +1279,12 @@
     "matchday": 23,
     "home_team": "Man City",
     "away_team": "Arsenal",
-    "home_win_prob": 0.33148909235301643,
-    "draw_prob": 0.19121558529958058,
-    "away_win_prob": 0.477295322347403,
+    "home_win_prob": 0.38102186735444726,
+    "draw_prob": 0.1978863179158301,
+    "away_win_prob": 0.4210918147297226,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.477295322347403
+    "confidence": 0.4210918147297226
   },
   {
     "match_id": 560763,
@@ -1552,129 +1292,12 @@
     "matchday": 23,
     "home_team": "Brentford",
     "away_team": "Man United",
-    "home_win_prob": 0.4014960780451125,
-    "draw_prob": 0.3363331937196431,
-    "away_win_prob": 0.26217072823524457,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4014960780451125
-  },
-  {
-    "match_id": 560772,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Arsenal",
-    "away_team": "Liverpool",
-    "home_win_prob": 0.5347157390322431,
-    "draw_prob": 0.2676454465075491,
-    "away_win_prob": 0.19763881446020803,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5347157390322431
-  },
-  {
-    "match_id": 560773,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Brighton Hove",
-    "away_team": "Hull City",
-    "home_win_prob": 0.44542226914912975,
-    "draw_prob": 0.30107399996621786,
-    "away_win_prob": 0.2535037308846524,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.44542226914912975
-  },
-  {
-    "match_id": 560774,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Sunderland",
-    "away_team": "Aston Villa",
-    "home_win_prob": 0.39546430633909446,
-    "draw_prob": 0.2266508018407406,
-    "away_win_prob": 0.3778848918201654,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.39546430633909446
-  },
-  {
-    "match_id": 560775,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Crystal Palace",
-    "away_team": "Coventry City",
-    "home_win_prob": 0.3844183785474655,
-    "draw_prob": 0.28206498903195487,
-    "away_win_prob": 0.3335166324205797,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.3844183785474655
-  },
-  {
-    "match_id": 560776,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Ipswich Town",
-    "away_team": "Tottenham",
-    "home_win_prob": 0.15253141198176004,
-    "draw_prob": 0.25580288686402636,
-    "away_win_prob": 0.5916657011542139,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.5916657011542139
-  },
-  {
-    "match_id": 560777,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Everton",
-    "away_team": "Newcastle",
-    "home_win_prob": 0.3827017602326416,
-    "draw_prob": 0.3088556220028116,
-    "away_win_prob": 0.3084426177645473,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.3827017602326416
-  },
-  {
-    "match_id": 560778,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Fulham",
-    "away_team": "Man City",
-    "home_win_prob": 0.35224890842453843,
-    "draw_prob": 0.3058855169016914,
-    "away_win_prob": 0.3418655746737702,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.35224890842453843
-  },
-  {
-    "match_id": 560779,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Leeds United",
-    "away_team": "Bournemouth",
-    "home_win_prob": 0.3944941680213943,
-    "draw_prob": 0.24717885650533883,
-    "away_win_prob": 0.35832697547326686,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.3944941680213943
-  },
-  {
-    "match_id": 560780,
-    "utc_date": "2027-02-06 15:00:00+00:00",
-    "matchday": 24,
-    "home_team": "Man United",
-    "away_team": "Chelsea",
-    "home_win_prob": 0.3665495349696085,
-    "draw_prob": 0.221505121154416,
-    "away_win_prob": 0.41194534387597587,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.41194534387597587
+    "home_win_prob": 0.38112152759100537,
+    "draw_prob": 0.39173905624606253,
+    "away_win_prob": 0.22713941616293187,
+    "predicted_result": "D",
+    "predicted_result_display": "Draw",
+    "confidence": 0.39173905624606253
   },
   {
     "match_id": 560781,
@@ -1682,12 +1305,129 @@
     "matchday": 24,
     "home_team": "Nottingham",
     "away_team": "Brentford",
-    "home_win_prob": 0.3631466598624295,
-    "draw_prob": 0.31924728330041796,
-    "away_win_prob": 0.31760605683715265,
+    "home_win_prob": 0.37221976232879217,
+    "draw_prob": 0.301434382731343,
+    "away_win_prob": 0.326345854939865,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3631466598624295
+    "confidence": 0.37221976232879217
+  },
+  {
+    "match_id": 560780,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Man United",
+    "away_team": "Chelsea",
+    "home_win_prob": 0.3656776660583601,
+    "draw_prob": 0.21916442728875832,
+    "away_win_prob": 0.41515790665288177,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.41515790665288177
+  },
+  {
+    "match_id": 560778,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Fulham",
+    "away_team": "Man City",
+    "home_win_prob": 0.32151485948465897,
+    "draw_prob": 0.29980013205033157,
+    "away_win_prob": 0.3786850084650096,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.3786850084650096
+  },
+  {
+    "match_id": 560777,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Everton",
+    "away_team": "Newcastle",
+    "home_win_prob": 0.39809826666907944,
+    "draw_prob": 0.3052810242616098,
+    "away_win_prob": 0.29662070906931104,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.39809826666907944
+  },
+  {
+    "match_id": 560779,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Leeds United",
+    "away_team": "Bournemouth",
+    "home_win_prob": 0.4228064778177599,
+    "draw_prob": 0.2664661699419424,
+    "away_win_prob": 0.31072735224029774,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4228064778177599
+  },
+  {
+    "match_id": 560775,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Crystal Palace",
+    "away_team": "Coventry City",
+    "home_win_prob": 0.37447972792057527,
+    "draw_prob": 0.2798209271195518,
+    "away_win_prob": 0.3456993449598731,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.37447972792057527
+  },
+  {
+    "match_id": 560774,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Sunderland",
+    "away_team": "Aston Villa",
+    "home_win_prob": 0.3747057698760311,
+    "draw_prob": 0.24462167005359187,
+    "away_win_prob": 0.38067256007037714,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.38067256007037714
+  },
+  {
+    "match_id": 560773,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Brighton Hove",
+    "away_team": "Hull City",
+    "home_win_prob": 0.4054786398781873,
+    "draw_prob": 0.27322084475669645,
+    "away_win_prob": 0.3213005153651168,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4054786398781873
+  },
+  {
+    "match_id": 560772,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "home_win_prob": 0.5520316838547528,
+    "draw_prob": 0.20138543975899975,
+    "away_win_prob": 0.24658287638624796,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5520316838547528
+  },
+  {
+    "match_id": 560776,
+    "utc_date": "2027-02-06 15:00:00+00:00",
+    "matchday": 24,
+    "home_team": "Ipswich Town",
+    "away_team": "Tottenham",
+    "home_win_prob": 0.1466708577132065,
+    "draw_prob": 0.29027053927388957,
+    "away_win_prob": 0.5630586030129041,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.5630586030129041
   },
   {
     "match_id": 560791,
@@ -1695,116 +1435,12 @@
     "matchday": 25,
     "home_team": "Ipswich Town",
     "away_team": "Arsenal",
-    "home_win_prob": 0.0912274642773694,
-    "draw_prob": 0.21082053234158868,
-    "away_win_prob": 0.6979520033810419,
+    "home_win_prob": 0.10154365513255861,
+    "draw_prob": 0.2385605154080407,
+    "away_win_prob": 0.6598958294594007,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.6979520033810419
-  },
-  {
-    "match_id": 560790,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Man United",
-    "away_team": "Brighton Hove",
-    "home_win_prob": 0.3740668083248029,
-    "draw_prob": 0.21057115883197763,
-    "away_win_prob": 0.4153620328432197,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4153620328432197
-  },
-  {
-    "match_id": 560789,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Tottenham",
-    "away_team": "Man City",
-    "home_win_prob": 0.35083174239137466,
-    "draw_prob": 0.3145363968516482,
-    "away_win_prob": 0.33463186075697743,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.35083174239137466
-  },
-  {
-    "match_id": 560788,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Fulham",
-    "away_team": "Nottingham",
-    "home_win_prob": 0.5077465820278675,
-    "draw_prob": 0.22107016991021883,
-    "away_win_prob": 0.2711832480619138,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5077465820278675
-  },
-  {
-    "match_id": 560787,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Newcastle",
-    "away_team": "Chelsea",
-    "home_win_prob": 0.48543940087624565,
-    "draw_prob": 0.2101601744685714,
-    "away_win_prob": 0.30440042465518324,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.48543940087624565
-  },
-  {
-    "match_id": 560786,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Crystal Palace",
-    "away_team": "Brentford",
-    "home_win_prob": 0.2602383306019662,
-    "draw_prob": 0.3243424389675995,
-    "away_win_prob": 0.4154192304304344,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4154192304304344
-  },
-  {
-    "match_id": 560785,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Aston Villa",
-    "away_team": "Bournemouth",
-    "home_win_prob": 0.5110710447165944,
-    "draw_prob": 0.24172616697292373,
-    "away_win_prob": 0.247202788310482,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5110710447165944
-  },
-  {
-    "match_id": 560784,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Hull City",
-    "away_team": "Sunderland",
-    "home_win_prob": 0.37950248352832266,
-    "draw_prob": 0.2869070988247499,
-    "away_win_prob": 0.3335904176469276,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.37950248352832266
-  },
-  {
-    "match_id": 560783,
-    "utc_date": "2027-02-10 20:00:00+00:00",
-    "matchday": 25,
-    "home_team": "Coventry City",
-    "away_team": "Liverpool",
-    "home_win_prob": 0.32530538714458496,
-    "draw_prob": 0.226371281073513,
-    "away_win_prob": 0.4483233317819022,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4483233317819022
+    "confidence": 0.6598958294594007
   },
   {
     "match_id": 560782,
@@ -1812,38 +1448,116 @@
     "matchday": 25,
     "home_team": "Everton",
     "away_team": "Leeds United",
-    "home_win_prob": 0.4265325447775758,
-    "draw_prob": 0.2959454972447271,
-    "away_win_prob": 0.2775219579776975,
+    "home_win_prob": 0.43941494913793483,
+    "draw_prob": 0.2874313925755512,
+    "away_win_prob": 0.27315365828651395,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4265325447775758
+    "confidence": 0.43941494913793483
   },
   {
-    "match_id": 560801,
-    "utc_date": "2027-02-20 15:00:00+00:00",
-    "matchday": 26,
-    "home_team": "Leeds United",
-    "away_team": "Aston Villa",
-    "home_win_prob": 0.43120686848574513,
-    "draw_prob": 0.24701215924056227,
-    "away_win_prob": 0.3217809722736928,
+    "match_id": 560783,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Coventry City",
+    "away_team": "Liverpool",
+    "home_win_prob": 0.48491558652816397,
+    "draw_prob": 0.255359770656857,
+    "away_win_prob": 0.2597246428149793,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.43120686848574513
+    "confidence": 0.48491558652816397
   },
   {
-    "match_id": 560800,
-    "utc_date": "2027-02-20 15:00:00+00:00",
-    "matchday": 26,
-    "home_team": "Sunderland",
-    "away_team": "Everton",
-    "home_win_prob": 0.45074450468005783,
-    "draw_prob": 0.26355178759008685,
-    "away_win_prob": 0.28570370772985604,
+    "match_id": 560784,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Hull City",
+    "away_team": "Sunderland",
+    "home_win_prob": 0.39432736358044357,
+    "draw_prob": 0.30535883940664893,
+    "away_win_prob": 0.3003137970129076,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.45074450468005783
+    "confidence": 0.39432736358044357
+  },
+  {
+    "match_id": 560785,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Aston Villa",
+    "away_team": "Bournemouth",
+    "home_win_prob": 0.5001624231194421,
+    "draw_prob": 0.2201380452682157,
+    "away_win_prob": 0.27969953161234234,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5001624231194421
+  },
+  {
+    "match_id": 560786,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Crystal Palace",
+    "away_team": "Brentford",
+    "home_win_prob": 0.25696108392675027,
+    "draw_prob": 0.2784425444507952,
+    "away_win_prob": 0.46459637162245426,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.46459637162245426
+  },
+  {
+    "match_id": 560787,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Newcastle",
+    "away_team": "Chelsea",
+    "home_win_prob": 0.5131127333720504,
+    "draw_prob": 0.2072295159061878,
+    "away_win_prob": 0.27965775072176197,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5131127333720504
+  },
+  {
+    "match_id": 560788,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Fulham",
+    "away_team": "Nottingham",
+    "home_win_prob": 0.45919047496964316,
+    "draw_prob": 0.2307757096078747,
+    "away_win_prob": 0.31003381542248226,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.45919047496964316
+  },
+  {
+    "match_id": 560789,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Tottenham",
+    "away_team": "Man City",
+    "home_win_prob": 0.3550776949039591,
+    "draw_prob": 0.3190375307382374,
+    "away_win_prob": 0.3258847743578038,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.3550776949039591
+  },
+  {
+    "match_id": 560790,
+    "utc_date": "2027-02-10 20:00:00+00:00",
+    "matchday": 25,
+    "home_team": "Man United",
+    "away_team": "Brighton Hove",
+    "home_win_prob": 0.3323678480185478,
+    "draw_prob": 0.2608587788529665,
+    "away_win_prob": 0.4067733731284859,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.4067733731284859
   },
   {
     "match_id": 560799,
@@ -1851,12 +1565,12 @@
     "matchday": 26,
     "home_team": "Brighton Hove",
     "away_team": "Tottenham",
-    "home_win_prob": 0.5139479616570675,
-    "draw_prob": 0.2309854036270121,
-    "away_win_prob": 0.2550666347159206,
+    "home_win_prob": 0.4501963669930927,
+    "draw_prob": 0.23306220960950738,
+    "away_win_prob": 0.31674142339740013,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5139479616570675
+    "confidence": 0.4501963669930927
   },
   {
     "match_id": 560798,
@@ -1864,12 +1578,38 @@
     "matchday": 26,
     "home_team": "Nottingham",
     "away_team": "Man United",
-    "home_win_prob": 0.3747248701038891,
-    "draw_prob": 0.34998659055093917,
-    "away_win_prob": 0.275288539345172,
+    "home_win_prob": 0.37559105759771627,
+    "draw_prob": 0.3409962814559558,
+    "away_win_prob": 0.28341266094632817,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3747248701038891
+    "confidence": 0.37559105759771627
+  },
+  {
+    "match_id": 560801,
+    "utc_date": "2027-02-20 15:00:00+00:00",
+    "matchday": 26,
+    "home_team": "Leeds United",
+    "away_team": "Aston Villa",
+    "home_win_prob": 0.46736355335956375,
+    "draw_prob": 0.23821171635003335,
+    "away_win_prob": 0.29442473029040295,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.46736355335956375
+  },
+  {
+    "match_id": 560800,
+    "utc_date": "2027-02-20 15:00:00+00:00",
+    "matchday": 26,
+    "home_team": "Sunderland",
+    "away_team": "Everton",
+    "home_win_prob": 0.43476474007115135,
+    "draw_prob": 0.25972852730436335,
+    "away_win_prob": 0.30550673262448574,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.43476474007115135
   },
   {
     "match_id": 560797,
@@ -1877,12 +1617,12 @@
     "matchday": 26,
     "home_team": "Arsenal",
     "away_team": "Fulham",
-    "home_win_prob": 0.5708295792390667,
-    "draw_prob": 0.2071257726380054,
-    "away_win_prob": 0.2220446481229277,
+    "home_win_prob": 0.5821825221783261,
+    "draw_prob": 0.1983474975621794,
+    "away_win_prob": 0.2194699802594948,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5708295792390667
+    "confidence": 0.5821825221783261
   },
   {
     "match_id": 560796,
@@ -1890,12 +1630,12 @@
     "matchday": 26,
     "home_team": "Liverpool",
     "away_team": "Hull City",
-    "home_win_prob": 0.6102587115848355,
-    "draw_prob": 0.2242677933986922,
-    "away_win_prob": 0.16547349501647216,
+    "home_win_prob": 0.6336926915639929,
+    "draw_prob": 0.21445746945671587,
+    "away_win_prob": 0.15184983897929116,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.6102587115848355
+    "confidence": 0.6336926915639929
   },
   {
     "match_id": 560795,
@@ -1903,12 +1643,12 @@
     "matchday": 26,
     "home_team": "Chelsea",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.5535142772599719,
-    "draw_prob": 0.23200119861248983,
-    "away_win_prob": 0.21448452412753852,
+    "home_win_prob": 0.5327463810595625,
+    "draw_prob": 0.24904274435016763,
+    "away_win_prob": 0.21821087459026983,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5535142772599719
+    "confidence": 0.5327463810595625
   },
   {
     "match_id": 560794,
@@ -1916,12 +1656,12 @@
     "matchday": 26,
     "home_team": "Brentford",
     "away_team": "Coventry City",
-    "home_win_prob": 0.45820103172617804,
-    "draw_prob": 0.33470977401420554,
-    "away_win_prob": 0.2070891942596168,
+    "home_win_prob": 0.5075422822056324,
+    "draw_prob": 0.32119476718289647,
+    "away_win_prob": 0.17126295061147107,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.45820103172617804
+    "confidence": 0.5075422822056324
   },
   {
     "match_id": 560793,
@@ -1929,12 +1669,12 @@
     "matchday": 26,
     "home_team": "Bournemouth",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.4557588823573972,
-    "draw_prob": 0.39139089180657216,
-    "away_win_prob": 0.15285022583603053,
+    "home_win_prob": 0.47998969955257936,
+    "draw_prob": 0.33532850525602487,
+    "away_win_prob": 0.18468179519139588,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4557588823573972
+    "confidence": 0.47998969955257936
   },
   {
     "match_id": 560792,
@@ -1942,12 +1682,12 @@
     "matchday": 26,
     "home_team": "Man City",
     "away_team": "Newcastle",
-    "home_win_prob": 0.5179946059346552,
-    "draw_prob": 0.20001222077041791,
-    "away_win_prob": 0.2819931732949268,
+    "home_win_prob": 0.5619258725868894,
+    "draw_prob": 0.18483696337172578,
+    "away_win_prob": 0.25323716404138497,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5179946059346552
+    "confidence": 0.5619258725868894
   },
   {
     "match_id": 560811,
@@ -1955,12 +1695,12 @@
     "matchday": 27,
     "home_team": "Hull City",
     "away_team": "Man City",
-    "home_win_prob": 0.2834771557034816,
-    "draw_prob": 0.3103720298142639,
-    "away_win_prob": 0.40615081448225476,
+    "home_win_prob": 0.30240503710019595,
+    "draw_prob": 0.289532410004033,
+    "away_win_prob": 0.4080625528957709,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.40615081448225476
+    "confidence": 0.4080625528957709
   },
   {
     "match_id": 560810,
@@ -1968,12 +1708,12 @@
     "matchday": 27,
     "home_team": "Newcastle",
     "away_team": "Brentford",
-    "home_win_prob": 0.5107853287015199,
-    "draw_prob": 0.18605918329091753,
-    "away_win_prob": 0.3031554880075627,
+    "home_win_prob": 0.4983941867695961,
+    "draw_prob": 0.1918637598212739,
+    "away_win_prob": 0.3097420534091302,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5107853287015199
+    "confidence": 0.4983941867695961
   },
   {
     "match_id": 560809,
@@ -1981,12 +1721,12 @@
     "matchday": 27,
     "home_team": "Tottenham",
     "away_team": "Liverpool",
-    "home_win_prob": 0.3770276919560224,
-    "draw_prob": 0.34848381505392817,
-    "away_win_prob": 0.27448849299004935,
+    "home_win_prob": 0.3864094599500772,
+    "draw_prob": 0.3520052124970693,
+    "away_win_prob": 0.2615853275528535,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3770276919560224
+    "confidence": 0.3864094599500772
   },
   {
     "match_id": 560808,
@@ -1994,12 +1734,12 @@
     "matchday": 27,
     "home_team": "Aston Villa",
     "away_team": "Chelsea",
-    "home_win_prob": 0.5275055269594062,
-    "draw_prob": 0.1977268420748536,
-    "away_win_prob": 0.27476763096574036,
+    "home_win_prob": 0.45311373771429914,
+    "draw_prob": 0.2179707406719233,
+    "away_win_prob": 0.3289155216137776,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5275055269594062
+    "confidence": 0.45311373771429914
   },
   {
     "match_id": 560807,
@@ -2007,12 +1747,12 @@
     "matchday": 27,
     "home_team": "Fulham",
     "away_team": "Leeds United",
-    "home_win_prob": 0.44653884422673157,
-    "draw_prob": 0.2876828112307434,
-    "away_win_prob": 0.2657783445425249,
+    "home_win_prob": 0.44687358083990325,
+    "draw_prob": 0.2728339941187169,
+    "away_win_prob": 0.28029242504137974,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.44653884422673157
+    "confidence": 0.44687358083990325
   },
   {
     "match_id": 560805,
@@ -2020,12 +1760,12 @@
     "matchday": 27,
     "home_team": "Coventry City",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.3817914989110042,
-    "draw_prob": 0.22797507094304456,
-    "away_win_prob": 0.39023343014595135,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.39023343014595135
+    "home_win_prob": 0.47772817909309145,
+    "draw_prob": 0.2691920473698001,
+    "away_win_prob": 0.25307977353710853,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.47772817909309145
   },
   {
     "match_id": 560804,
@@ -2033,12 +1773,12 @@
     "matchday": 27,
     "home_team": "Ipswich Town",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.15997261674127308,
-    "draw_prob": 0.28636889689283457,
-    "away_win_prob": 0.5536584863658924,
+    "home_win_prob": 0.16685354990173207,
+    "draw_prob": 0.36216519852962015,
+    "away_win_prob": 0.4709812515686482,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.5536584863658924
+    "confidence": 0.4709812515686482
   },
   {
     "match_id": 560803,
@@ -2046,12 +1786,12 @@
     "matchday": 27,
     "home_team": "Man United",
     "away_team": "Arsenal",
-    "home_win_prob": 0.24516103159317543,
-    "draw_prob": 0.20234856668733633,
-    "away_win_prob": 0.5524904017194885,
+    "home_win_prob": 0.274798575631976,
+    "draw_prob": 0.21650615103902196,
+    "away_win_prob": 0.5086952733290024,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.5524904017194885
+    "confidence": 0.5086952733290024
   },
   {
     "match_id": 560802,
@@ -2059,12 +1799,12 @@
     "matchday": 27,
     "home_team": "Crystal Palace",
     "away_team": "Sunderland",
-    "home_win_prob": 0.2942406128038864,
-    "draw_prob": 0.34275525525379424,
-    "away_win_prob": 0.36300413194231956,
+    "home_win_prob": 0.29915535609315114,
+    "draw_prob": 0.3007737271861789,
+    "away_win_prob": 0.4000709167206702,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.36300413194231956
+    "confidence": 0.4000709167206702
   },
   {
     "match_id": 560806,
@@ -2072,90 +1812,12 @@
     "matchday": 27,
     "home_team": "Everton",
     "away_team": "Nottingham",
-    "home_win_prob": 0.3844927731326632,
-    "draw_prob": 0.3280550573504338,
-    "away_win_prob": 0.28745216951690344,
+    "home_win_prob": 0.39297005387993167,
+    "draw_prob": 0.3190860575755169,
+    "away_win_prob": 0.28794388854455166,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3844927731326632
-  },
-  {
-    "match_id": 560816,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Leeds United",
-    "away_team": "Hull City",
-    "home_win_prob": 0.44677986293650007,
-    "draw_prob": 0.28860819090173817,
-    "away_win_prob": 0.26461194616176215,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.44677986293650007
-  },
-  {
-    "match_id": 560812,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Nottingham",
-    "away_team": "Newcastle",
-    "home_win_prob": 0.3146653347792391,
-    "draw_prob": 0.40057977319592175,
-    "away_win_prob": 0.28475489202483917,
-    "predicted_result": "D",
-    "predicted_result_display": "Draw",
-    "confidence": 0.40057977319592175
-  },
-  {
-    "match_id": 560813,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Bournemouth",
-    "away_team": "Tottenham",
-    "home_win_prob": 0.38823571447996696,
-    "draw_prob": 0.34165328248774407,
-    "away_win_prob": 0.27011100303228885,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.38823571447996696
-  },
-  {
-    "match_id": 560814,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Man City",
-    "away_team": "Everton",
-    "home_win_prob": 0.5659575252882945,
-    "draw_prob": 0.2284939785342397,
-    "away_win_prob": 0.205548496177466,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5659575252882945
-  },
-  {
-    "match_id": 560815,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Arsenal",
-    "away_team": "Crystal Palace",
-    "home_win_prob": 0.5521988733027231,
-    "draw_prob": 0.3257306538137494,
-    "away_win_prob": 0.12207047288352753,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5521988733027231
-  },
-  {
-    "match_id": 560817,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Sunderland",
-    "away_team": "Man United",
-    "home_win_prob": 0.5242570322125953,
-    "draw_prob": 0.23036193738709904,
-    "away_win_prob": 0.24538103040030554,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5242570322125953
+    "confidence": 0.39297005387993167
   },
   {
     "match_id": 560818,
@@ -2163,38 +1825,12 @@
     "matchday": 28,
     "home_team": "Liverpool",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.547289165336655,
-    "draw_prob": 0.24177173857078393,
-    "away_win_prob": 0.21093909609256123,
+    "home_win_prob": 0.5440791623675594,
+    "draw_prob": 0.22016816438714876,
+    "away_win_prob": 0.23575267324529217,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.547289165336655
-  },
-  {
-    "match_id": 560819,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Brighton Hove",
-    "away_team": "Fulham",
-    "home_win_prob": 0.46795925473407757,
-    "draw_prob": 0.2453844011075969,
-    "away_win_prob": 0.28665634415832536,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.46795925473407757
-  },
-  {
-    "match_id": 560820,
-    "utc_date": "2027-03-03 20:00:00+00:00",
-    "matchday": 28,
-    "home_team": "Brentford",
-    "away_team": "Ipswich Town",
-    "home_win_prob": 0.5318876092182131,
-    "draw_prob": 0.28931846974233627,
-    "away_win_prob": 0.17879392103945105,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5318876092182131
+    "confidence": 0.5440791623675594
   },
   {
     "match_id": 560821,
@@ -2202,25 +1838,116 @@
     "matchday": 28,
     "home_team": "Chelsea",
     "away_team": "Coventry City",
-    "home_win_prob": 0.529822259472863,
-    "draw_prob": 0.2524917496944609,
-    "away_win_prob": 0.21768599083267648,
+    "home_win_prob": 0.5188680097453223,
+    "draw_prob": 0.26432596019303356,
+    "away_win_prob": 0.21680603006164428,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.529822259472863
+    "confidence": 0.5188680097453223
   },
   {
-    "match_id": 560829,
-    "utc_date": "2027-03-13 15:00:00+00:00",
-    "matchday": 29,
-    "home_team": "Aston Villa",
-    "away_team": "Hull City",
-    "home_win_prob": 0.5040385985882035,
-    "draw_prob": 0.2632272515806947,
-    "away_win_prob": 0.2327341498311021,
+    "match_id": 560820,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Brentford",
+    "away_team": "Ipswich Town",
+    "home_win_prob": 0.5331683044692648,
+    "draw_prob": 0.30036929086892283,
+    "away_win_prob": 0.16646240466181234,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5040385985882035
+    "confidence": 0.5331683044692648
+  },
+  {
+    "match_id": 560819,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Brighton Hove",
+    "away_team": "Fulham",
+    "home_win_prob": 0.4082218106485438,
+    "draw_prob": 0.25794013907382607,
+    "away_win_prob": 0.33383805027763036,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4082218106485438
+  },
+  {
+    "match_id": 560817,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Sunderland",
+    "away_team": "Man United",
+    "home_win_prob": 0.5044602083092429,
+    "draw_prob": 0.2589480765112587,
+    "away_win_prob": 0.23659171517949878,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5044602083092429
+  },
+  {
+    "match_id": 560812,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Nottingham",
+    "away_team": "Newcastle",
+    "home_win_prob": 0.3384720547896585,
+    "draw_prob": 0.3748215203672513,
+    "away_win_prob": 0.2867064248430901,
+    "predicted_result": "D",
+    "predicted_result_display": "Draw",
+    "confidence": 0.3748215203672513
+  },
+  {
+    "match_id": 560815,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Arsenal",
+    "away_team": "Crystal Palace",
+    "home_win_prob": 0.5764772907698806,
+    "draw_prob": 0.3012251213486096,
+    "away_win_prob": 0.12229758788150973,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5764772907698806
+  },
+  {
+    "match_id": 560814,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Man City",
+    "away_team": "Everton",
+    "home_win_prob": 0.6014095786059505,
+    "draw_prob": 0.19794096757461627,
+    "away_win_prob": 0.20064945381943347,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.6014095786059505
+  },
+  {
+    "match_id": 560813,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Bournemouth",
+    "away_team": "Tottenham",
+    "home_win_prob": 0.43047780670291275,
+    "draw_prob": 0.3167013958368637,
+    "away_win_prob": 0.25282079746022357,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.43047780670291275
+  },
+  {
+    "match_id": 560816,
+    "utc_date": "2027-03-03 20:00:00+00:00",
+    "matchday": 28,
+    "home_team": "Leeds United",
+    "away_team": "Hull City",
+    "home_win_prob": 0.48152053070802503,
+    "draw_prob": 0.2496740589900532,
+    "away_win_prob": 0.268805410301922,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.48152053070802503
   },
   {
     "match_id": 560828,
@@ -2228,12 +1955,12 @@
     "matchday": 29,
     "home_team": "Chelsea",
     "away_team": "Arsenal",
-    "home_win_prob": 0.2978662963627427,
-    "draw_prob": 0.2647324055191433,
-    "away_win_prob": 0.43740129811811435,
+    "home_win_prob": 0.3182287022675774,
+    "draw_prob": 0.24193139242344094,
+    "away_win_prob": 0.4398399053089821,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.43740129811811435
+    "confidence": 0.4398399053089821
   },
   {
     "match_id": 560831,
@@ -2241,12 +1968,12 @@
     "matchday": 29,
     "home_team": "Sunderland",
     "away_team": "Brentford",
-    "home_win_prob": 0.41635825411195093,
-    "draw_prob": 0.22038419074080692,
-    "away_win_prob": 0.36325755514724256,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.41635825411195093
+    "home_win_prob": 0.3754777663486173,
+    "draw_prob": 0.23682731929245585,
+    "away_win_prob": 0.38769491435892683,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.38769491435892683
   },
   {
     "match_id": 560830,
@@ -2254,12 +1981,25 @@
     "matchday": 29,
     "home_team": "Man United",
     "away_team": "Everton",
-    "home_win_prob": 0.38932531458099406,
-    "draw_prob": 0.25420133712316223,
-    "away_win_prob": 0.35647334829584376,
+    "home_win_prob": 0.366067223324843,
+    "draw_prob": 0.23613510993395398,
+    "away_win_prob": 0.39779766674120304,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.39779766674120304
+  },
+  {
+    "match_id": 560829,
+    "utc_date": "2027-03-13 15:00:00+00:00",
+    "matchday": 29,
+    "home_team": "Aston Villa",
+    "away_team": "Hull City",
+    "home_win_prob": 0.5077152074217809,
+    "draw_prob": 0.24085503438281225,
+    "away_win_prob": 0.25142975819540686,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.38932531458099406
+    "confidence": 0.5077152074217809
   },
   {
     "match_id": 560827,
@@ -2267,64 +2007,12 @@
     "matchday": 29,
     "home_team": "Bournemouth",
     "away_team": "Newcastle",
-    "home_win_prob": 0.4380960566006078,
-    "draw_prob": 0.33473533753868123,
-    "away_win_prob": 0.2271686058607111,
+    "home_win_prob": 0.44544683052433476,
+    "draw_prob": 0.33303623208101035,
+    "away_win_prob": 0.22151693739465497,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4380960566006078
-  },
-  {
-    "match_id": 560822,
-    "utc_date": "2027-03-13 15:00:00+00:00",
-    "matchday": 29,
-    "home_team": "Leeds United",
-    "away_team": "Brighton Hove",
-    "home_win_prob": 0.4538926044733072,
-    "draw_prob": 0.23103971727008876,
-    "away_win_prob": 0.315067678256604,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4538926044733072
-  },
-  {
-    "match_id": 560825,
-    "utc_date": "2027-03-13 15:00:00+00:00",
-    "matchday": 29,
-    "home_team": "Liverpool",
-    "away_team": "Ipswich Town",
-    "home_win_prob": 0.6620982225323463,
-    "draw_prob": 0.22028163477142218,
-    "away_win_prob": 0.11762014269623161,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.6620982225323463
-  },
-  {
-    "match_id": 560824,
-    "utc_date": "2027-03-13 15:00:00+00:00",
-    "matchday": 29,
-    "home_team": "Crystal Palace",
-    "away_team": "Fulham",
-    "home_win_prob": 0.27666875788430206,
-    "draw_prob": 0.33072014278053463,
-    "away_win_prob": 0.39261109933516347,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.39261109933516347
-  },
-  {
-    "match_id": 560823,
-    "utc_date": "2027-03-13 15:00:00+00:00",
-    "matchday": 29,
-    "home_team": "Tottenham",
-    "away_team": "Nottingham",
-    "home_win_prob": 0.39291871759940894,
-    "draw_prob": 0.3693860990058483,
-    "away_win_prob": 0.23769518339474277,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.39291871759940894
+    "confidence": 0.44544683052433476
   },
   {
     "match_id": 560826,
@@ -2332,25 +2020,64 @@
     "matchday": 29,
     "home_team": "Coventry City",
     "away_team": "Man City",
-    "home_win_prob": 0.32854599112772476,
-    "draw_prob": 0.2500277896080826,
-    "away_win_prob": 0.4214262192641928,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4214262192641928
-  },
-  {
-    "match_id": 560841,
-    "utc_date": "2027-03-20 15:00:00+00:00",
-    "matchday": 30,
-    "home_team": "Newcastle",
-    "away_team": "Leeds United",
-    "home_win_prob": 0.514094943320051,
-    "draw_prob": 0.22055393929729142,
-    "away_win_prob": 0.26535111738265776,
+    "home_win_prob": 0.38769160527590935,
+    "draw_prob": 0.2887145254687523,
+    "away_win_prob": 0.32359386925533834,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.514094943320051
+    "confidence": 0.38769160527590935
+  },
+  {
+    "match_id": 560825,
+    "utc_date": "2027-03-13 15:00:00+00:00",
+    "matchday": 29,
+    "home_team": "Liverpool",
+    "away_team": "Ipswich Town",
+    "home_win_prob": 0.6595033608710387,
+    "draw_prob": 0.226242053719664,
+    "away_win_prob": 0.11425458540929746,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.6595033608710387
+  },
+  {
+    "match_id": 560824,
+    "utc_date": "2027-03-13 15:00:00+00:00",
+    "matchday": 29,
+    "home_team": "Crystal Palace",
+    "away_team": "Fulham",
+    "home_win_prob": 0.2816549561788106,
+    "draw_prob": 0.3099882820004569,
+    "away_win_prob": 0.4083567618207327,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.4083567618207327
+  },
+  {
+    "match_id": 560823,
+    "utc_date": "2027-03-13 15:00:00+00:00",
+    "matchday": 29,
+    "home_team": "Tottenham",
+    "away_team": "Nottingham",
+    "home_win_prob": 0.39403418983900074,
+    "draw_prob": 0.374537025941249,
+    "away_win_prob": 0.23142878421975024,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.39403418983900074
+  },
+  {
+    "match_id": 560822,
+    "utc_date": "2027-03-13 15:00:00+00:00",
+    "matchday": 29,
+    "home_team": "Leeds United",
+    "away_team": "Brighton Hove",
+    "home_win_prob": 0.4770488349688218,
+    "draw_prob": 0.21965445427609695,
+    "away_win_prob": 0.30329671075508124,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4770488349688218
   },
   {
     "match_id": 560840,
@@ -2358,12 +2085,12 @@
     "matchday": 30,
     "home_team": "Everton",
     "away_team": "Tottenham",
-    "home_win_prob": 0.30781650013029344,
-    "draw_prob": 0.3355778953240324,
-    "away_win_prob": 0.3566056045456743,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.3566056045456743
+    "home_win_prob": 0.31457773214380924,
+    "draw_prob": 0.34420852722342027,
+    "away_win_prob": 0.34121374063277066,
+    "predicted_result": "D",
+    "predicted_result_display": "Draw",
+    "confidence": 0.34420852722342027
   },
   {
     "match_id": 560839,
@@ -2371,12 +2098,12 @@
     "matchday": 30,
     "home_team": "Nottingham",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.349108345595019,
-    "draw_prob": 0.31433177654327055,
-    "away_win_prob": 0.33655987786171054,
+    "home_win_prob": 0.3783806045986327,
+    "draw_prob": 0.31272100619353566,
+    "away_win_prob": 0.30889838920783186,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.349108345595019
+    "confidence": 0.3783806045986327
   },
   {
     "match_id": 560838,
@@ -2384,12 +2111,12 @@
     "matchday": 30,
     "home_team": "Hull City",
     "away_team": "Chelsea",
-    "home_win_prob": 0.35237248896954854,
-    "draw_prob": 0.29627617935723843,
-    "away_win_prob": 0.3513513316732132,
+    "home_win_prob": 0.3878001542584601,
+    "draw_prob": 0.3115560988397146,
+    "away_win_prob": 0.30064374690182555,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.35237248896954854
+    "confidence": 0.3878001542584601
   },
   {
     "match_id": 560837,
@@ -2397,12 +2124,25 @@
     "matchday": 30,
     "home_team": "Fulham",
     "away_team": "Liverpool",
-    "home_win_prob": 0.3985677760277185,
-    "draw_prob": 0.24359932563427683,
-    "away_win_prob": 0.35783289833800436,
+    "home_win_prob": 0.3773902849401798,
+    "draw_prob": 0.2290542215118101,
+    "away_win_prob": 0.3935554935480099,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.3935554935480099
+  },
+  {
+    "match_id": 560841,
+    "utc_date": "2027-03-20 15:00:00+00:00",
+    "matchday": 30,
+    "home_team": "Newcastle",
+    "away_team": "Leeds United",
+    "home_win_prob": 0.5088889028594885,
+    "draw_prob": 0.23118312472409389,
+    "away_win_prob": 0.25992797241641763,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3985677760277185
+    "confidence": 0.5088889028594885
   },
   {
     "match_id": 560835,
@@ -2410,12 +2150,12 @@
     "matchday": 30,
     "home_team": "Ipswich Town",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.31699908679383326,
-    "draw_prob": 0.4202008335807433,
-    "away_win_prob": 0.2628000796254236,
+    "home_win_prob": 0.30973159890995067,
+    "draw_prob": 0.35172004407273455,
+    "away_win_prob": 0.3385483570173149,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.4202008335807433
+    "confidence": 0.35172004407273455
   },
   {
     "match_id": 560834,
@@ -2423,12 +2163,12 @@
     "matchday": 30,
     "home_team": "Man City",
     "away_team": "Man United",
-    "home_win_prob": 0.4902262832702769,
-    "draw_prob": 0.26166978694507387,
-    "away_win_prob": 0.24810392978464968,
+    "home_win_prob": 0.4927609813967152,
+    "draw_prob": 0.28657856632978185,
+    "away_win_prob": 0.22066045227350334,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4902262832702769
+    "confidence": 0.4927609813967152
   },
   {
     "match_id": 560833,
@@ -2436,12 +2176,12 @@
     "matchday": 30,
     "home_team": "Brighton Hove",
     "away_team": "Coventry City",
-    "home_win_prob": 0.5038531879105704,
-    "draw_prob": 0.2885501212653895,
-    "away_win_prob": 0.2075966908240403,
+    "home_win_prob": 0.46646467938104974,
+    "draw_prob": 0.3215883030553019,
+    "away_win_prob": 0.21194701756364864,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5038531879105704
+    "confidence": 0.46646467938104974
   },
   {
     "match_id": 560832,
@@ -2449,12 +2189,12 @@
     "matchday": 30,
     "home_team": "Brentford",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.40148193784057024,
-    "draw_prob": 0.29767164971660764,
-    "away_win_prob": 0.3008464124428224,
+    "home_win_prob": 0.46671474437338134,
+    "draw_prob": 0.3246939977195207,
+    "away_win_prob": 0.2085912579070982,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.40148193784057024
+    "confidence": 0.46671474437338134
   },
   {
     "match_id": 560836,
@@ -2462,25 +2202,12 @@
     "matchday": 30,
     "home_team": "Arsenal",
     "away_team": "Sunderland",
-    "home_win_prob": 0.5425405856834419,
-    "draw_prob": 0.2649203517169153,
-    "away_win_prob": 0.1925390625996431,
+    "home_win_prob": 0.5573278741526733,
+    "draw_prob": 0.2507154853060873,
+    "away_win_prob": 0.19195664054123998,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5425405856834419
-  },
-  {
-    "match_id": 560848,
-    "utc_date": "2027-04-10 14:00:00+00:00",
-    "matchday": 31,
-    "home_team": "Bournemouth",
-    "away_team": "Man City",
-    "home_win_prob": 0.3017702297134777,
-    "draw_prob": 0.3964712458244404,
-    "away_win_prob": 0.3017585244620819,
-    "predicted_result": "D",
-    "predicted_result_display": "Draw",
-    "confidence": 0.3964712458244404
+    "confidence": 0.5573278741526733
   },
   {
     "match_id": 560851,
@@ -2488,12 +2215,12 @@
     "matchday": 31,
     "home_team": "Aston Villa",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.5446064404555573,
-    "draw_prob": 0.2004668174290342,
-    "away_win_prob": 0.25492674211540856,
+    "home_win_prob": 0.4908286264343376,
+    "draw_prob": 0.18381418417461692,
+    "away_win_prob": 0.3253571893910456,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5446064404555573
+    "confidence": 0.4908286264343376
   },
   {
     "match_id": 560850,
@@ -2501,12 +2228,12 @@
     "matchday": 31,
     "home_team": "Tottenham",
     "away_team": "Brentford",
-    "home_win_prob": 0.4597390114916152,
-    "draw_prob": 0.2973765920028047,
-    "away_win_prob": 0.24288439650558014,
+    "home_win_prob": 0.45517729229697956,
+    "draw_prob": 0.28434054876345155,
+    "away_win_prob": 0.26048215893956905,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4597390114916152
+    "confidence": 0.45517729229697956
   },
   {
     "match_id": 560849,
@@ -2514,12 +2241,25 @@
     "matchday": 31,
     "home_team": "Crystal Palace",
     "away_team": "Everton",
-    "home_win_prob": 0.2222536765373285,
-    "draw_prob": 0.3991423862848852,
-    "away_win_prob": 0.3786039371777865,
+    "home_win_prob": 0.2499169203966419,
+    "draw_prob": 0.35185119144423554,
+    "away_win_prob": 0.3982318881591227,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.3982318881591227
+  },
+  {
+    "match_id": 560848,
+    "utc_date": "2027-04-10 14:00:00+00:00",
+    "matchday": 31,
+    "home_team": "Bournemouth",
+    "away_team": "Man City",
+    "home_win_prob": 0.341196771103884,
+    "draw_prob": 0.3688416133163136,
+    "away_win_prob": 0.2899616155798023,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.3991423862848852
+    "confidence": 0.3688416133163136
   },
   {
     "match_id": 560847,
@@ -2527,64 +2267,12 @@
     "matchday": 31,
     "home_team": "Coventry City",
     "away_team": "Arsenal",
-    "home_win_prob": 0.22753520156281667,
-    "draw_prob": 0.2023785686981976,
-    "away_win_prob": 0.5700862297389859,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.5700862297389859
-  },
-  {
-    "match_id": 560842,
-    "utc_date": "2027-04-10 14:00:00+00:00",
-    "matchday": 31,
-    "home_team": "Sunderland",
-    "away_team": "Ipswich Town",
-    "home_win_prob": 0.604052958875615,
-    "draw_prob": 0.19224342313336606,
-    "away_win_prob": 0.2037036179910193,
+    "home_win_prob": 0.35327995342469065,
+    "draw_prob": 0.31422451535059076,
+    "away_win_prob": 0.33249553122471864,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.604052958875615
-  },
-  {
-    "match_id": 560845,
-    "utc_date": "2027-04-10 14:00:00+00:00",
-    "matchday": 31,
-    "home_team": "Chelsea",
-    "away_team": "Fulham",
-    "home_win_prob": 0.48017764740622565,
-    "draw_prob": 0.20869907188810866,
-    "away_win_prob": 0.31112328070566586,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.48017764740622565
-  },
-  {
-    "match_id": 560844,
-    "utc_date": "2027-04-10 14:00:00+00:00",
-    "matchday": 31,
-    "home_team": "Man United",
-    "away_team": "Hull City",
-    "home_win_prob": 0.3998326764305486,
-    "draw_prob": 0.2411808390110572,
-    "away_win_prob": 0.35898648455839455,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.3998326764305486
-  },
-  {
-    "match_id": 560843,
-    "utc_date": "2027-04-10 14:00:00+00:00",
-    "matchday": 31,
-    "home_team": "Leeds United",
-    "away_team": "Nottingham",
-    "home_win_prob": 0.4739610779829747,
-    "draw_prob": 0.23835424948194997,
-    "away_win_prob": 0.28768467253507546,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.4739610779829747
+    "confidence": 0.35327995342469065
   },
   {
     "match_id": 560846,
@@ -2592,12 +2280,64 @@
     "matchday": 31,
     "home_team": "Liverpool",
     "away_team": "Newcastle",
-    "home_win_prob": 0.6111715805805342,
-    "draw_prob": 0.22156776174374013,
-    "away_win_prob": 0.1672606576757256,
+    "home_win_prob": 0.6367263011539086,
+    "draw_prob": 0.20961822289500376,
+    "away_win_prob": 0.15365547595108775,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.6111715805805342
+    "confidence": 0.6367263011539086
+  },
+  {
+    "match_id": 560844,
+    "utc_date": "2027-04-10 14:00:00+00:00",
+    "matchday": 31,
+    "home_team": "Man United",
+    "away_team": "Hull City",
+    "home_win_prob": 0.35625040555481474,
+    "draw_prob": 0.2155933107382189,
+    "away_win_prob": 0.42815628370696657,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.42815628370696657
+  },
+  {
+    "match_id": 560843,
+    "utc_date": "2027-04-10 14:00:00+00:00",
+    "matchday": 31,
+    "home_team": "Leeds United",
+    "away_team": "Nottingham",
+    "home_win_prob": 0.4971783630621993,
+    "draw_prob": 0.22638068881922546,
+    "away_win_prob": 0.27644094811857545,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4971783630621993
+  },
+  {
+    "match_id": 560842,
+    "utc_date": "2027-04-10 14:00:00+00:00",
+    "matchday": 31,
+    "home_team": "Sunderland",
+    "away_team": "Ipswich Town",
+    "home_win_prob": 0.5913945537826039,
+    "draw_prob": 0.2119396765991135,
+    "away_win_prob": 0.19666576961828283,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.5913945537826039
+  },
+  {
+    "match_id": 560845,
+    "utc_date": "2027-04-10 14:00:00+00:00",
+    "matchday": 31,
+    "home_team": "Chelsea",
+    "away_team": "Fulham",
+    "home_win_prob": 0.4462534061617432,
+    "draw_prob": 0.24394811245639192,
+    "away_win_prob": 0.30979848138186517,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.4462534061617432
   },
   {
     "match_id": 560858,
@@ -2605,12 +2345,12 @@
     "matchday": 32,
     "home_team": "Ipswich Town",
     "away_team": "Man United",
-    "home_win_prob": 0.3213339860375739,
-    "draw_prob": 0.33538225858439946,
-    "away_win_prob": 0.34328375537802686,
+    "home_win_prob": 0.2875281501368116,
+    "draw_prob": 0.3533817203783439,
+    "away_win_prob": 0.35909012948484476,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.34328375537802686
+    "confidence": 0.35909012948484476
   },
   {
     "match_id": 560861,
@@ -2618,12 +2358,12 @@
     "matchday": 32,
     "home_team": "Everton",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.32136229396574434,
-    "draw_prob": 0.33186478036110834,
-    "away_win_prob": 0.3467729256731473,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.3467729256731473
+    "home_win_prob": 0.33672090706798935,
+    "draw_prob": 0.3314500563794124,
+    "away_win_prob": 0.3318290365525982,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.33672090706798935
   },
   {
     "match_id": 560860,
@@ -2631,25 +2371,12 @@
     "matchday": 32,
     "home_team": "Newcastle",
     "away_team": "Tottenham",
-    "home_win_prob": 0.4944188495553323,
-    "draw_prob": 0.19124285324663856,
-    "away_win_prob": 0.3143382971980294,
+    "home_win_prob": 0.561229020545863,
+    "draw_prob": 0.18520271423219306,
+    "away_win_prob": 0.2535682652219441,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4944188495553323
-  },
-  {
-    "match_id": 560859,
-    "utc_date": "2027-04-17 14:00:00+00:00",
-    "matchday": 32,
-    "home_team": "Man City",
-    "away_team": "Crystal Palace",
-    "home_win_prob": 0.5208203912540804,
-    "draw_prob": 0.29459203025815983,
-    "away_win_prob": 0.18458757848775986,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.5208203912540804
+    "confidence": 0.561229020545863
   },
   {
     "match_id": 560857,
@@ -2657,25 +2384,25 @@
     "matchday": 32,
     "home_team": "Arsenal",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.5303622926231069,
-    "draw_prob": 0.23958897413736888,
-    "away_win_prob": 0.23004873323952432,
+    "home_win_prob": 0.5457544908531115,
+    "draw_prob": 0.2038284335712211,
+    "away_win_prob": 0.25041707557566784,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5303622926231069
+    "confidence": 0.5457544908531115
   },
   {
-    "match_id": 560854,
+    "match_id": 560859,
     "utc_date": "2027-04-17 14:00:00+00:00",
     "matchday": 32,
-    "home_team": "Brentford",
-    "away_team": "Leeds United",
-    "home_win_prob": 0.4267544000592997,
-    "draw_prob": 0.3276063806100092,
-    "away_win_prob": 0.24563921933069133,
+    "home_team": "Man City",
+    "away_team": "Crystal Palace",
+    "home_win_prob": 0.5393655201782482,
+    "draw_prob": 0.2770443517884497,
+    "away_win_prob": 0.1835901280333022,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4267544000592997
+    "confidence": 0.5393655201782482
   },
   {
     "match_id": 560855,
@@ -2683,12 +2410,25 @@
     "matchday": 32,
     "home_team": "Nottingham",
     "away_team": "Liverpool",
-    "home_win_prob": 0.26965013892942075,
-    "draw_prob": 0.27981139390630827,
-    "away_win_prob": 0.45053846716427076,
+    "home_win_prob": 0.3384933684971952,
+    "draw_prob": 0.2519183654500388,
+    "away_win_prob": 0.40958826605276594,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.45053846716427076
+    "confidence": 0.40958826605276594
+  },
+  {
+    "match_id": 560854,
+    "utc_date": "2027-04-17 14:00:00+00:00",
+    "matchday": 32,
+    "home_team": "Brentford",
+    "away_team": "Leeds United",
+    "home_win_prob": 0.43953890994898037,
+    "draw_prob": 0.33266068826435197,
+    "away_win_prob": 0.22780040178666752,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.43953890994898037
   },
   {
     "match_id": 560856,
@@ -2696,12 +2436,12 @@
     "matchday": 32,
     "home_team": "Hull City",
     "away_team": "Coventry City",
-    "home_win_prob": 0.43416193302945283,
-    "draw_prob": 0.26043579122884225,
-    "away_win_prob": 0.30540227574170525,
+    "home_win_prob": 0.46614796799291885,
+    "draw_prob": 0.26972083141491415,
+    "away_win_prob": 0.26413120059216694,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.43416193302945283
+    "confidence": 0.46614796799291885
   },
   {
     "match_id": 560853,
@@ -2709,12 +2449,12 @@
     "matchday": 32,
     "home_team": "Fulham",
     "away_team": "Sunderland",
-    "home_win_prob": 0.4474616513934466,
-    "draw_prob": 0.2805258752811306,
-    "away_win_prob": 0.2720124733254227,
+    "home_win_prob": 0.44071535441755033,
+    "draw_prob": 0.2940758981514638,
+    "away_win_prob": 0.265208747430986,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4474616513934466
+    "confidence": 0.44071535441755033
   },
   {
     "match_id": 560852,
@@ -2722,12 +2462,12 @@
     "matchday": 32,
     "home_team": "Brighton Hove",
     "away_team": "Chelsea",
-    "home_win_prob": 0.4827739800729232,
-    "draw_prob": 0.2315386079621712,
-    "away_win_prob": 0.28568741196490577,
+    "home_win_prob": 0.4370138591524046,
+    "draw_prob": 0.261179528737351,
+    "away_win_prob": 0.3018066121102447,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4827739800729232
+    "confidence": 0.4370138591524046
   },
   {
     "match_id": 560870,
@@ -2735,12 +2475,12 @@
     "matchday": 33,
     "home_team": "Brentford",
     "away_team": "Fulham",
-    "home_win_prob": 0.39070266954904,
-    "draw_prob": 0.28730461523738676,
-    "away_win_prob": 0.3219927152135733,
+    "home_win_prob": 0.37546398280057874,
+    "draw_prob": 0.3412197982490649,
+    "away_win_prob": 0.28331621895035647,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.39070266954904
+    "confidence": 0.37546398280057874
   },
   {
     "match_id": 560869,
@@ -2748,12 +2488,12 @@
     "matchday": 33,
     "home_team": "Aston Villa",
     "away_team": "Coventry City",
-    "home_win_prob": 0.5302883673187199,
-    "draw_prob": 0.27495281088109635,
-    "away_win_prob": 0.19475882180018417,
+    "home_win_prob": 0.5272458508440475,
+    "draw_prob": 0.26735480886018964,
+    "away_win_prob": 0.20539934029576287,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5302883673187199
+    "confidence": 0.5272458508440475
   },
   {
     "match_id": 560868,
@@ -2761,12 +2501,12 @@
     "matchday": 33,
     "home_team": "Newcastle",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.602495259057699,
-    "draw_prob": 0.234983881238835,
-    "away_win_prob": 0.1625208597034663,
+    "home_win_prob": 0.5677180865301932,
+    "draw_prob": 0.2815397544298297,
+    "away_win_prob": 0.15074215903997717,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.602495259057699
+    "confidence": 0.5677180865301932
   },
   {
     "match_id": 560867,
@@ -2774,12 +2514,12 @@
     "matchday": 33,
     "home_team": "Nottingham",
     "away_team": "Sunderland",
-    "home_win_prob": 0.3763975841572641,
-    "draw_prob": 0.35762093428121217,
-    "away_win_prob": 0.2659814815615239,
+    "home_win_prob": 0.3838734112982292,
+    "draw_prob": 0.3458145150221908,
+    "away_win_prob": 0.2703120736795801,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3763975841572641
+    "confidence": 0.3838734112982292
   },
   {
     "match_id": 560871,
@@ -2787,12 +2527,12 @@
     "matchday": 33,
     "home_team": "Leeds United",
     "away_team": "Liverpool",
-    "home_win_prob": 0.32599595796768344,
-    "draw_prob": 0.2659171882794273,
-    "away_win_prob": 0.4080868537528891,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4080868537528891
+    "home_win_prob": 0.411688348758218,
+    "draw_prob": 0.2478396920642005,
+    "away_win_prob": 0.3404719591775814,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.411688348758218
   },
   {
     "match_id": 560865,
@@ -2800,12 +2540,12 @@
     "matchday": 33,
     "home_team": "Man United",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.35259832402752955,
-    "draw_prob": 0.32969346280034584,
-    "away_win_prob": 0.31770821317212483,
-    "predicted_result": "H",
-    "predicted_result_display": "Home Win",
-    "confidence": 0.35259832402752955
+    "home_win_prob": 0.35392584632601903,
+    "draw_prob": 0.28459582100612957,
+    "away_win_prob": 0.3614783326678514,
+    "predicted_result": "A",
+    "predicted_result_display": "Away Win",
+    "confidence": 0.3614783326678514
   },
   {
     "match_id": 560864,
@@ -2813,12 +2553,12 @@
     "matchday": 33,
     "home_team": "Tottenham",
     "away_team": "Hull City",
-    "home_win_prob": 0.4045757737861157,
-    "draw_prob": 0.34163009678658635,
-    "away_win_prob": 0.25379412942729807,
+    "home_win_prob": 0.39666302218431454,
+    "draw_prob": 0.34261410715661755,
+    "away_win_prob": 0.260722870659068,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4045757737861157
+    "confidence": 0.39666302218431454
   },
   {
     "match_id": 560863,
@@ -2826,12 +2566,12 @@
     "matchday": 33,
     "home_team": "Bournemouth",
     "away_team": "Arsenal",
-    "home_win_prob": 0.3364667178962103,
-    "draw_prob": 0.3935876902013642,
-    "away_win_prob": 0.2699455919024256,
+    "home_win_prob": 0.33391751976450623,
+    "draw_prob": 0.3507145400095339,
+    "away_win_prob": 0.31536794022595993,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.3935876902013642
+    "confidence": 0.3507145400095339
   },
   {
     "match_id": 560862,
@@ -2839,12 +2579,12 @@
     "matchday": 33,
     "home_team": "Chelsea",
     "away_team": "Man City",
-    "home_win_prob": 0.3530796539682594,
-    "draw_prob": 0.26732976766763134,
-    "away_win_prob": 0.37959057836410975,
+    "home_win_prob": 0.34648174803816495,
+    "draw_prob": 0.21968939718573896,
+    "away_win_prob": 0.43382885477609656,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.37959057836410975
+    "confidence": 0.43382885477609656
   },
   {
     "match_id": 560866,
@@ -2852,12 +2592,12 @@
     "matchday": 33,
     "home_team": "Everton",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.36061535944258816,
-    "draw_prob": 0.3169720654368263,
-    "away_win_prob": 0.3224125751205858,
+    "home_win_prob": 0.3635466796589099,
+    "draw_prob": 0.3243696879007776,
+    "away_win_prob": 0.31208363244031256,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.36061535944258816
+    "confidence": 0.3635466796589099
   },
   {
     "match_id": 560881,
@@ -2865,12 +2605,12 @@
     "matchday": 34,
     "home_team": "Ipswich Town",
     "away_team": "Leeds United",
-    "home_win_prob": 0.30567798502426013,
-    "draw_prob": 0.1934505474149358,
-    "away_win_prob": 0.5008714675608039,
+    "home_win_prob": 0.2953732594188933,
+    "draw_prob": 0.1772538148549521,
+    "away_win_prob": 0.5273729257261546,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.5008714675608039
+    "confidence": 0.5273729257261546
   },
   {
     "match_id": 560880,
@@ -2878,12 +2618,12 @@
     "matchday": 34,
     "home_team": "Crystal Palace",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.2814224109366624,
-    "draw_prob": 0.3394397326852742,
-    "away_win_prob": 0.3791378563780636,
+    "home_win_prob": 0.29884363590857377,
+    "draw_prob": 0.30678108429380896,
+    "away_win_prob": 0.3943752797976173,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.3791378563780636
+    "confidence": 0.3943752797976173
   },
   {
     "match_id": 560879,
@@ -2891,12 +2631,12 @@
     "matchday": 34,
     "home_team": "Arsenal",
     "away_team": "Tottenham",
-    "home_win_prob": 0.5900594297848307,
-    "draw_prob": 0.24781504122654777,
-    "away_win_prob": 0.16212552898862145,
+    "home_win_prob": 0.6157027952770792,
+    "draw_prob": 0.19869116986004806,
+    "away_win_prob": 0.18560603486287308,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5900594297848307
+    "confidence": 0.6157027952770792
   },
   {
     "match_id": 560878,
@@ -2904,12 +2644,12 @@
     "matchday": 34,
     "home_team": "Liverpool",
     "away_team": "Chelsea",
-    "home_win_prob": 0.5142587921594531,
-    "draw_prob": 0.23532017072346406,
-    "away_win_prob": 0.2504210371170828,
+    "home_win_prob": 0.524148225440285,
+    "draw_prob": 0.24116902587889139,
+    "away_win_prob": 0.23468274868082362,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5142587921594531
+    "confidence": 0.524148225440285
   },
   {
     "match_id": 560877,
@@ -2917,12 +2657,12 @@
     "matchday": 34,
     "home_team": "Fulham",
     "away_team": "Everton",
-    "home_win_prob": 0.43865933207243984,
-    "draw_prob": 0.24181917654829507,
-    "away_win_prob": 0.31952149137926517,
+    "home_win_prob": 0.3999638985735383,
+    "draw_prob": 0.2543383100821439,
+    "away_win_prob": 0.3456977913443177,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.43865933207243984
+    "confidence": 0.3999638985735383
   },
   {
     "match_id": 560876,
@@ -2930,12 +2670,12 @@
     "matchday": 34,
     "home_team": "Man City",
     "away_team": "Brentford",
-    "home_win_prob": 0.6077459866196601,
-    "draw_prob": 0.18109773711907312,
-    "away_win_prob": 0.21115627626126676,
+    "home_win_prob": 0.5743742754922841,
+    "draw_prob": 0.18148085318788454,
+    "away_win_prob": 0.2441448713198316,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.6077459866196601
+    "confidence": 0.5743742754922841
   },
   {
     "match_id": 560874,
@@ -2943,12 +2683,12 @@
     "matchday": 34,
     "home_team": "Coventry City",
     "away_team": "Man United",
-    "home_win_prob": 0.5177577296947937,
-    "draw_prob": 0.27722748461278773,
-    "away_win_prob": 0.20501478569241882,
+    "home_win_prob": 0.5925521235241269,
+    "draw_prob": 0.2711888912535541,
+    "away_win_prob": 0.13625898522231888,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5177577296947937
+    "confidence": 0.5925521235241269
   },
   {
     "match_id": 560873,
@@ -2956,12 +2696,12 @@
     "matchday": 34,
     "home_team": "Brighton Hove",
     "away_team": "Nottingham",
-    "home_win_prob": 0.5172814361123499,
-    "draw_prob": 0.22748179491326304,
-    "away_win_prob": 0.2552367689743873,
+    "home_win_prob": 0.47100234409041264,
+    "draw_prob": 0.24231132346012393,
+    "away_win_prob": 0.28668633244946373,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5172814361123499
+    "confidence": 0.47100234409041264
   },
   {
     "match_id": 560872,
@@ -2969,12 +2709,12 @@
     "matchday": 34,
     "home_team": "Sunderland",
     "away_team": "Newcastle",
-    "home_win_prob": 0.4473006876440964,
-    "draw_prob": 0.25067854864781314,
-    "away_win_prob": 0.30202076370809083,
+    "home_win_prob": 0.43349330446031525,
+    "draw_prob": 0.2643143957243162,
+    "away_win_prob": 0.3021922998153689,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4473006876440964
+    "confidence": 0.43349330446031525
   },
   {
     "match_id": 560875,
@@ -2982,12 +2722,12 @@
     "matchday": 34,
     "home_team": "Hull City",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.3177584915683229,
-    "draw_prob": 0.24187802348227283,
-    "away_win_prob": 0.44036348494940425,
+    "home_win_prob": 0.3347399449167164,
+    "draw_prob": 0.31216790600317845,
+    "away_win_prob": 0.35309214908010544,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.44036348494940425
+    "confidence": 0.35309214908010544
   },
   {
     "match_id": 560888,
@@ -2995,12 +2735,12 @@
     "matchday": 35,
     "home_team": "Brighton Hove",
     "away_team": "Sunderland",
-    "home_win_prob": 0.4418618910973246,
-    "draw_prob": 0.27529043602157394,
-    "away_win_prob": 0.2828476728811014,
+    "home_win_prob": 0.45309869185792984,
+    "draw_prob": 0.29200722438249327,
+    "away_win_prob": 0.25489408375957723,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4418618910973246
+    "confidence": 0.45309869185792984
   },
   {
     "match_id": 560890,
@@ -3008,12 +2748,12 @@
     "matchday": 35,
     "home_team": "Everton",
     "away_team": "Hull City",
-    "home_win_prob": 0.3841226052571769,
-    "draw_prob": 0.3408425083216595,
-    "away_win_prob": 0.27503488642116375,
+    "home_win_prob": 0.36872800596725647,
+    "draw_prob": 0.3371901848722537,
+    "away_win_prob": 0.29408180916049015,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.3841226052571769
+    "confidence": 0.36872800596725647
   },
   {
     "match_id": 560891,
@@ -3021,12 +2761,12 @@
     "matchday": 35,
     "home_team": "Bournemouth",
     "away_team": "Man United",
-    "home_win_prob": 0.4733545520840078,
-    "draw_prob": 0.34902975719702034,
-    "away_win_prob": 0.17761569071897176,
+    "home_win_prob": 0.49058581684545977,
+    "draw_prob": 0.32235011100499955,
+    "away_win_prob": 0.18706407214954104,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4733545520840078
+    "confidence": 0.49058581684545977
   },
   {
     "match_id": 560887,
@@ -3034,12 +2774,12 @@
     "matchday": 35,
     "home_team": "Newcastle",
     "away_team": "Coventry City",
-    "home_win_prob": 0.49352587957706545,
-    "draw_prob": 0.24331217298556773,
-    "away_win_prob": 0.26316194743736687,
+    "home_win_prob": 0.4530698121955688,
+    "draw_prob": 0.2796390516891752,
+    "away_win_prob": 0.26729113611525623,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.49352587957706545
+    "confidence": 0.4530698121955688
   },
   {
     "match_id": 560889,
@@ -3047,12 +2787,12 @@
     "matchday": 35,
     "home_team": "Tottenham",
     "away_team": "Chelsea",
-    "home_win_prob": 0.4193303887216502,
-    "draw_prob": 0.3537942554733454,
-    "away_win_prob": 0.22687535580500426,
+    "home_win_prob": 0.413018503593111,
+    "draw_prob": 0.3501821493806101,
+    "away_win_prob": 0.23679934702627897,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4193303887216502
+    "confidence": 0.413018503593111
   },
   {
     "match_id": 560885,
@@ -3060,12 +2800,12 @@
     "matchday": 35,
     "home_team": "Nottingham",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.3239568222940313,
-    "draw_prob": 0.4672464995102931,
-    "away_win_prob": 0.20879667819567552,
+    "home_win_prob": 0.323284244731274,
+    "draw_prob": 0.42237546635791196,
+    "away_win_prob": 0.25434028891081395,
     "predicted_result": "D",
     "predicted_result_display": "Draw",
-    "confidence": 0.4672464995102931
+    "confidence": 0.42237546635791196
   },
   {
     "match_id": 560884,
@@ -3073,12 +2813,12 @@
     "matchday": 35,
     "home_team": "Fulham",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.5038279833384705,
-    "draw_prob": 0.2660540146161441,
-    "away_win_prob": 0.23011800204538502,
+    "home_win_prob": 0.5100187760339211,
+    "draw_prob": 0.2478351414494788,
+    "away_win_prob": 0.24214608251660022,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5038279833384705
+    "confidence": 0.5100187760339211
   },
   {
     "match_id": 560883,
@@ -3086,12 +2826,12 @@
     "matchday": 35,
     "home_team": "Leeds United",
     "away_team": "Arsenal",
-    "home_win_prob": 0.26397958344442346,
-    "draw_prob": 0.3486365701990096,
-    "away_win_prob": 0.38738384635656714,
+    "home_win_prob": 0.29993094088031663,
+    "draw_prob": 0.3087293673804465,
+    "away_win_prob": 0.39133969173923705,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.38738384635656714
+    "confidence": 0.39133969173923705
   },
   {
     "match_id": 560882,
@@ -3099,12 +2839,12 @@
     "matchday": 35,
     "home_team": "Man City",
     "away_team": "Liverpool",
-    "home_win_prob": 0.4226207333470072,
-    "draw_prob": 0.16951170304410454,
-    "away_win_prob": 0.4078675636088883,
+    "home_win_prob": 0.4830427360814973,
+    "draw_prob": 0.15230492130641682,
+    "away_win_prob": 0.364652342612086,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4226207333470072
+    "confidence": 0.4830427360814973
   },
   {
     "match_id": 560886,
@@ -3112,12 +2852,12 @@
     "matchday": 35,
     "home_team": "Brentford",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.4153947441682386,
-    "draw_prob": 0.26478960531581985,
-    "away_win_prob": 0.3198156505159417,
+    "home_win_prob": 0.409405563852564,
+    "draw_prob": 0.31440878476667106,
+    "away_win_prob": 0.27618565138076484,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4153947441682386
+    "confidence": 0.409405563852564
   },
   {
     "match_id": 560895,
@@ -3125,12 +2865,12 @@
     "matchday": 36,
     "home_team": "Arsenal",
     "away_team": "Nottingham",
-    "home_win_prob": 0.5990333777685104,
-    "draw_prob": 0.2398299481836983,
-    "away_win_prob": 0.16113667404779158,
+    "home_win_prob": 0.6697910068025484,
+    "draw_prob": 0.17576893468249707,
+    "away_win_prob": 0.15444005851495451,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5990333777685104
+    "confidence": 0.6697910068025484
   },
   {
     "match_id": 560894,
@@ -3138,12 +2878,12 @@
     "matchday": 36,
     "home_team": "Ipswich Town",
     "away_team": "Man City",
-    "home_win_prob": 0.17394955661044698,
-    "draw_prob": 0.2908023412404881,
-    "away_win_prob": 0.535248102149065,
+    "home_win_prob": 0.1292179477062466,
+    "draw_prob": 0.27300704784681445,
+    "away_win_prob": 0.5977750044469389,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.535248102149065
+    "confidence": 0.5977750044469389
   },
   {
     "match_id": 560893,
@@ -3151,12 +2891,12 @@
     "matchday": 36,
     "home_team": "Liverpool",
     "away_team": "Brentford",
-    "home_win_prob": 0.5538755450814883,
-    "draw_prob": 0.21793129232347824,
-    "away_win_prob": 0.2281931625950335,
+    "home_win_prob": 0.587152536804994,
+    "draw_prob": 0.20434730569955653,
+    "away_win_prob": 0.2085001574954494,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5538755450814883
+    "confidence": 0.587152536804994
   },
   {
     "match_id": 560892,
@@ -3164,12 +2904,12 @@
     "matchday": 36,
     "home_team": "Sunderland",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.3568712926668583,
-    "draw_prob": 0.2264483592501877,
-    "away_win_prob": 0.41668034808295396,
+    "home_win_prob": 0.35454534425778456,
+    "draw_prob": 0.23894748888666448,
+    "away_win_prob": 0.4065071668555508,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.41668034808295396
+    "confidence": 0.4065071668555508
   },
   {
     "match_id": 560901,
@@ -3177,12 +2917,12 @@
     "matchday": 36,
     "home_team": "Coventry City",
     "away_team": "Tottenham",
-    "home_win_prob": 0.35845902267575075,
-    "draw_prob": 0.2113824236194904,
-    "away_win_prob": 0.4301585537047589,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.4301585537047589
+    "home_win_prob": 0.49431390794258545,
+    "draw_prob": 0.22600923937134973,
+    "away_win_prob": 0.27967685268606507,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.49431390794258545
   },
   {
     "match_id": 560900,
@@ -3190,12 +2930,12 @@
     "matchday": 36,
     "home_team": "Chelsea",
     "away_team": "Everton",
-    "home_win_prob": 0.4716693475264379,
-    "draw_prob": 0.22187259515519459,
-    "away_win_prob": 0.30645805731836795,
+    "home_win_prob": 0.46349360596037587,
+    "draw_prob": 0.22094273837983358,
+    "away_win_prob": 0.31556365565979083,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4716693475264379
+    "confidence": 0.46349360596037587
   },
   {
     "match_id": 560899,
@@ -3203,12 +2943,12 @@
     "matchday": 36,
     "home_team": "Aston Villa",
     "away_team": "Newcastle",
-    "home_win_prob": 0.527838093667755,
-    "draw_prob": 0.2026305556467397,
-    "away_win_prob": 0.2695313506855052,
+    "home_win_prob": 0.49461040195138317,
+    "draw_prob": 0.1809227888803745,
+    "away_win_prob": 0.32446680916824255,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.527838093667755
+    "confidence": 0.49461040195138317
   },
   {
     "match_id": 560898,
@@ -3216,12 +2956,12 @@
     "matchday": 36,
     "home_team": "Crystal Palace",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.25840475688902703,
-    "draw_prob": 0.32674247924899164,
-    "away_win_prob": 0.4148527638619814,
+    "home_win_prob": 0.248911609865106,
+    "draw_prob": 0.3321462449744068,
+    "away_win_prob": 0.4189421451604874,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.4148527638619814
+    "confidence": 0.4189421451604874
   },
   {
     "match_id": 560897,
@@ -3229,12 +2969,12 @@
     "matchday": 36,
     "home_team": "Man United",
     "away_team": "Leeds United",
-    "home_win_prob": 0.40104089244030333,
-    "draw_prob": 0.24375013870921333,
-    "away_win_prob": 0.3552089688504834,
+    "home_win_prob": 0.3789003055965096,
+    "draw_prob": 0.24831883301827162,
+    "away_win_prob": 0.37278086138521915,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.40104089244030333
+    "confidence": 0.3789003055965096
   },
   {
     "match_id": 560896,
@@ -3242,12 +2982,12 @@
     "matchday": 36,
     "home_team": "Hull City",
     "away_team": "Fulham",
-    "home_win_prob": 0.3351315339486036,
-    "draw_prob": 0.2775025055406246,
-    "away_win_prob": 0.38736596051077204,
-    "predicted_result": "A",
-    "predicted_result_display": "Away Win",
-    "confidence": 0.38736596051077204
+    "home_win_prob": 0.34904911868008937,
+    "draw_prob": 0.3167330728085661,
+    "away_win_prob": 0.3342178085113447,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.34904911868008937
   },
   {
     "match_id": 560910,
@@ -3255,12 +2995,12 @@
     "matchday": 37,
     "home_team": "Everton",
     "away_team": "Arsenal",
-    "home_win_prob": 0.21524822798135834,
-    "draw_prob": 0.3133686634964712,
-    "away_win_prob": 0.4713831085221709,
+    "home_win_prob": 0.24020556520553993,
+    "draw_prob": 0.32330666797531504,
+    "away_win_prob": 0.4364877668191452,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.4713831085221709
+    "confidence": 0.4364877668191452
   },
   {
     "match_id": 560909,
@@ -3268,12 +3008,12 @@
     "matchday": 37,
     "home_team": "Fulham",
     "away_team": "Coventry City",
-    "home_win_prob": 0.4767880840863984,
-    "draw_prob": 0.30631086225131976,
-    "away_win_prob": 0.21690105366228196,
+    "home_win_prob": 0.4529100410464492,
+    "draw_prob": 0.30838318791298425,
+    "away_win_prob": 0.2387067710405668,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4767880840863984
+    "confidence": 0.4529100410464492
   },
   {
     "match_id": 560911,
@@ -3281,12 +3021,12 @@
     "matchday": 37,
     "home_team": "Man City",
     "away_team": "Aston Villa",
-    "home_win_prob": 0.4789345236358335,
-    "draw_prob": 0.2085571831773757,
-    "away_win_prob": 0.3125082931867909,
+    "home_win_prob": 0.4719675041368936,
+    "draw_prob": 0.23627176725552612,
+    "away_win_prob": 0.2917607286075807,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4789345236358335
+    "confidence": 0.4719675041368936
   },
   {
     "match_id": 560908,
@@ -3294,12 +3034,12 @@
     "matchday": 37,
     "home_team": "Bournemouth",
     "away_team": "Chelsea",
-    "home_win_prob": 0.38359986053399014,
-    "draw_prob": 0.38550389524918205,
-    "away_win_prob": 0.23089624421682797,
-    "predicted_result": "D",
-    "predicted_result_display": "Draw",
-    "confidence": 0.38550389524918205
+    "home_win_prob": 0.3949356891096739,
+    "draw_prob": 0.3518369265906312,
+    "away_win_prob": 0.25322738429969477,
+    "predicted_result": "H",
+    "predicted_result_display": "Home Win",
+    "confidence": 0.3949356891096739
   },
   {
     "match_id": 560907,
@@ -3307,12 +3047,12 @@
     "matchday": 37,
     "home_team": "Nottingham",
     "away_team": "Ipswich Town",
-    "home_win_prob": 0.5017711700251151,
-    "draw_prob": 0.27463034739125997,
-    "away_win_prob": 0.22359848258362536,
+    "home_win_prob": 0.49611571596295123,
+    "draw_prob": 0.2710592818540333,
+    "away_win_prob": 0.23282500218301597,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5017711700251151
+    "confidence": 0.49611571596295123
   },
   {
     "match_id": 560904,
@@ -3320,12 +3060,12 @@
     "matchday": 37,
     "home_team": "Tottenham",
     "away_team": "Man United",
-    "home_win_prob": 0.4541249869786192,
-    "draw_prob": 0.3500928348236733,
-    "away_win_prob": 0.19578217819770743,
+    "home_win_prob": 0.4654782135240177,
+    "draw_prob": 0.3313954064995221,
+    "away_win_prob": 0.20312637997646035,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4541249869786192
+    "confidence": 0.4654782135240177
   },
   {
     "match_id": 560905,
@@ -3333,12 +3073,12 @@
     "matchday": 37,
     "home_team": "Leeds United",
     "away_team": "Sunderland",
-    "home_win_prob": 0.4049266624093114,
-    "draw_prob": 0.26396752428659065,
-    "away_win_prob": 0.331105813304098,
+    "home_win_prob": 0.42854826749955593,
+    "draw_prob": 0.2495457340708384,
+    "away_win_prob": 0.3219059984296057,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4049266624093114
+    "confidence": 0.42854826749955593
   },
   {
     "match_id": 560903,
@@ -3346,12 +3086,12 @@
     "matchday": 37,
     "home_team": "Newcastle",
     "away_team": "Crystal Palace",
-    "home_win_prob": 0.5029789544084384,
-    "draw_prob": 0.27773629114831455,
-    "away_win_prob": 0.2192847544432473,
+    "home_win_prob": 0.4782274499490342,
+    "draw_prob": 0.3246251423372041,
+    "away_win_prob": 0.19714740771376213,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5029789544084384
+    "confidence": 0.4782274499490342
   },
   {
     "match_id": 560902,
@@ -3359,12 +3099,12 @@
     "matchday": 37,
     "home_team": "Brentford",
     "away_team": "Hull City",
-    "home_win_prob": 0.42266594610009706,
-    "draw_prob": 0.34356490575853743,
-    "away_win_prob": 0.2337691481413658,
+    "home_win_prob": 0.4549143966381354,
+    "draw_prob": 0.3317403882751707,
+    "away_win_prob": 0.2133452150866937,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.42266594610009706
+    "confidence": 0.4549143966381354
   },
   {
     "match_id": 560906,
@@ -3372,12 +3112,12 @@
     "matchday": 37,
     "home_team": "Brighton Hove",
     "away_team": "Liverpool",
-    "home_win_prob": 0.41438012599760776,
-    "draw_prob": 0.2803096635286113,
-    "away_win_prob": 0.3053102104737806,
+    "home_win_prob": 0.3725079383375319,
+    "draw_prob": 0.2702676536067466,
+    "away_win_prob": 0.3572244080557215,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.41438012599760776
+    "confidence": 0.3725079383375319
   },
   {
     "match_id": 560920,
@@ -3385,12 +3125,12 @@
     "matchday": 38,
     "home_team": "Chelsea",
     "away_team": "Brentford",
-    "home_win_prob": 0.4500831932924229,
-    "draw_prob": 0.21226869018275785,
-    "away_win_prob": 0.3376481165248194,
+    "home_win_prob": 0.4485422283047913,
+    "draw_prob": 0.179509933057729,
+    "away_win_prob": 0.37194783863747993,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.4500831932924229
+    "confidence": 0.4485422283047913
   },
   {
     "match_id": 560912,
@@ -3398,12 +3138,12 @@
     "matchday": 38,
     "home_team": "Ipswich Town",
     "away_team": "Everton",
-    "home_win_prob": 0.16387006415385844,
-    "draw_prob": 0.38381339062629605,
-    "away_win_prob": 0.4523165452198457,
+    "home_win_prob": 0.16714967480519693,
+    "draw_prob": 0.31349201807108756,
+    "away_win_prob": 0.5193583071237156,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.4523165452198457
+    "confidence": 0.5193583071237156
   },
   {
     "match_id": 560913,
@@ -3411,12 +3151,12 @@
     "matchday": 38,
     "home_team": "Arsenal",
     "away_team": "Brighton Hove",
-    "home_win_prob": 0.5786136923511553,
-    "draw_prob": 0.20895635819607766,
-    "away_win_prob": 0.2124299494527671,
+    "home_win_prob": 0.5781769934841946,
+    "draw_prob": 0.17467818796848827,
+    "away_win_prob": 0.24714481854731718,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5786136923511553
+    "confidence": 0.5781769934841946
   },
   {
     "match_id": 560914,
@@ -3424,12 +3164,12 @@
     "matchday": 38,
     "home_team": "Liverpool",
     "away_team": "Bournemouth",
-    "home_win_prob": 0.5763935569262042,
-    "draw_prob": 0.22240177483701,
-    "away_win_prob": 0.20120466823678598,
+    "home_win_prob": 0.572771005041735,
+    "draw_prob": 0.21782790521913004,
+    "away_win_prob": 0.20940108973913518,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5763935569262042
+    "confidence": 0.572771005041735
   },
   {
     "match_id": 560915,
@@ -3437,12 +3177,12 @@
     "matchday": 38,
     "home_team": "Coventry City",
     "away_team": "Nottingham",
-    "home_win_prob": 0.436536362992646,
-    "draw_prob": 0.27393155245624407,
-    "away_win_prob": 0.2895320845511105,
+    "home_win_prob": 0.5738339338770659,
+    "draw_prob": 0.22569173898501088,
+    "away_win_prob": 0.20047432713792343,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.436536362992646
+    "confidence": 0.5738339338770659
   },
   {
     "match_id": 560916,
@@ -3450,12 +3190,12 @@
     "matchday": 38,
     "home_team": "Aston Villa",
     "away_team": "Tottenham",
-    "home_win_prob": 0.5441961901243525,
-    "draw_prob": 0.19535757473881582,
-    "away_win_prob": 0.2604462351368317,
+    "home_win_prob": 0.4930143039412593,
+    "draw_prob": 0.16334345192310917,
+    "away_win_prob": 0.34364224413563166,
     "predicted_result": "H",
     "predicted_result_display": "Home Win",
-    "confidence": 0.5441961901243525
+    "confidence": 0.4930143039412593
   },
   {
     "match_id": 560917,
@@ -3463,12 +3203,12 @@
     "matchday": 38,
     "home_team": "Hull City",
     "away_team": "Newcastle",
-    "home_win_prob": 0.33769224985164487,
-    "draw_prob": 0.2838964282181471,
-    "away_win_prob": 0.3784113219302085,
+    "home_win_prob": 0.3529924642160742,
+    "draw_prob": 0.2875173323622675,
+    "away_win_prob": 0.3594902034216587,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.3784113219302085
+    "confidence": 0.3594902034216587
   },
   {
     "match_id": 560918,
@@ -3476,12 +3216,12 @@
     "matchday": 38,
     "home_team": "Man United",
     "away_team": "Fulham",
-    "home_win_prob": 0.3853872150787566,
-    "draw_prob": 0.218746819991958,
-    "away_win_prob": 0.39586596492928566,
+    "home_win_prob": 0.36254835678585673,
+    "draw_prob": 0.23349149648281434,
+    "away_win_prob": 0.4039601467313293,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.39586596492928566
+    "confidence": 0.4039601467313293
   },
   {
     "match_id": 560919,
@@ -3489,12 +3229,12 @@
     "matchday": 38,
     "home_team": "Sunderland",
     "away_team": "Man City",
-    "home_win_prob": 0.344983049000761,
-    "draw_prob": 0.25735094256959656,
-    "away_win_prob": 0.3976660084296427,
+    "home_win_prob": 0.2953701357535436,
+    "draw_prob": 0.2609776605788696,
+    "away_win_prob": 0.44365220366758656,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.3976660084296427
+    "confidence": 0.44365220366758656
   },
   {
     "match_id": 560921,
@@ -3502,11 +3242,11 @@
     "matchday": 38,
     "home_team": "Crystal Palace",
     "away_team": "Leeds United",
-    "home_win_prob": 0.34826559507402394,
-    "draw_prob": 0.29461596584757943,
-    "away_win_prob": 0.35711843907839674,
+    "home_win_prob": 0.3563659013088274,
+    "draw_prob": 0.26195561759471286,
+    "away_win_prob": 0.38167848109645997,
     "predicted_result": "A",
     "predicted_result_display": "Away Win",
-    "confidence": 0.35711843907839674
+    "confidence": 0.38167848109645997
   }
 ]
